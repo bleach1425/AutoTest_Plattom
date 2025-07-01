@@ -53,7 +53,7 @@ def WebCase():
         # Get Post
         print("---------------------------")
         print("driver start")
-        p = subprocess.Popen(f'start python Web_example.py {account} {CaseNumber}', shell=Trueㄑ)
+        p = subprocess.Popen(f'start python Web_example.py {account} {CaseNumber}', shell=True)
         p.communicate()
         p.wait()
         os.chdir(main_path)
