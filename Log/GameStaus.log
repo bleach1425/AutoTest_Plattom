@@ -1,0 +1,803 @@
+2025-10-08T14:58:36.785880+0800 - ERROR - SITE: dh, DEVICE: PC, GAME: super_lottery, MES: {"error":"系統異常，煩請聯繫客服。(68e60b9c8ec56)"}  OK
+2025-10-08T15:36:34.481223+0800 - ERROR - SITE: eh, DEVICE: PC, GAME: super_lottery, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(68e6148248038)"}}  OK
+2025-10-08T15:39:56.498927+0800 - ERROR - SITE: el, DEVICE: PC, GAME: dream_game, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(68e6154c4ad37)"}}  OK
+2025-10-08T15:39:57.303424+0800 - ERROR - SITE: el, DEVICE: MOBILE, GAME: dream_game, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(68e6154d1aa0e)"}}  OK
+2025-10-08T15:45:07.827406+0800 - ERROR - SITE: eo, DEVICE: MOBILE, GAME: ob_slot, MES: {"error":"系統異常，煩請聯繫客服。(68e61683be6d9)"}   OK
+2025-10-08T15:47:41.617984+0800 - ERROR - SITE: ep, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(68e6171d4e1ce)"}
+2025-10-08T15:47:42.548210+0800 - ERROR - SITE: ep, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(68e6171e3e163)"}
+2025-10-08T15:53:07.057091+0800 - ERROR - SITE: eq, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68e61862d7590)"}
+2025-10-08T15:53:07.917763+0800 - ERROR - SITE: eq, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68e61863b4542)"}
+2025-10-08T15:55:29.719065+0800 - ERROR - SITE: es, DEVICE: MOBILE, GAME: fun_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68e618f18e5ed)"}
+2025-10-08T15:57:40.413523+0800 - ERROR - SITE: et, DEVICE: PC, GAME: fuyou_slot, MES: {"error":"系統異常，煩請聯繫客服。(68e6197417682)"}
+2025-10-08T15:57:41.295149+0800 - ERROR - SITE: et, DEVICE: MOBILE, GAME: fuyou_slot, MES: {"error":"系統異常，煩請聯繫客服。(68e619750bc21)"}
+2025-10-08T15:59:17.389007+0800 - ERROR - SITE: eu, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(68e619d510871)"}
+2025-10-08T15:59:18.282682+0800 - ERROR - SITE: eu, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(68e619d607b07)"}
+
+2025-10-09T16:03:42.751059+0800 - ERROR - SITE: cu, DEVICE: PC, GAME: xg_slot, MES: {"error":"系統異常，煩請聯繫客服。(68e76c5e500c5)"} 維護
+2025-10-09T16:03:44.209069+0800 - ERROR - SITE: cu, DEVICE: MOBILE, GAME: xg_slot, MES: {"error":"系統異常，煩請聯繫客服。(68e76c5fd0476)"} 維護
+2025-10-09T16:08:05.226555+0800 - ERROR - SITE: cx, DEVICE: PC, GAME: xg_slot, MES: {"error":"系統異常，煩請聯繫客服。(68e76d64d411a)"} 維護
+2025-10-09T16:08:07.158074+0800 - ERROR - SITE: cx, DEVICE: MOBILE, GAME: xg_slot, MES: {"error":"系統異常，煩請聯繫客服。(68e76d66bc0d1)"} 維護
+2025-10-09T16:19:19.171714+0800 - ERROR - SITE: dn, DEVICE: MOBILE, GAME: ob_slot, MES: {"error":"系統異常，煩請聯繫客服。(68e770071de41)"}
+2025-10-09T16:20:53.227824+0800 - ERROR - SITE: dn, DEVICE: PC, GAME: xg_slot, MES: {"error":"系統異常，煩請聯繫客服。(68e77064ced83)"} 維護
+2025-10-09T16:20:54.949936+0800 - ERROR - SITE: dn, DEVICE: MOBILE, GAME: xg_slot, MES: {"error":"系統異常，煩請聯繫客服。(68e770668f39f)"} 維護
+2025-10-09T16:28:21.339482+0800 - ERROR - SITE: ds, DEVICE: PC, GAME: xg_slot, MES: {"error":"系統異常，煩請聯繫客服。(68e77224ee829)"} 維護
+2025-10-09T16:28:23.511701+0800 - ERROR - SITE: ds, DEVICE: MOBILE, GAME: xg_slot, MES: {"error":"系統異常，煩請聯繫客服。(68e77227222f3)"} 維護
+2025-10-09T16:31:16.772649+0800 - ERROR - SITE: ee, DEVICE: PC, GAME: golden_poker, MES: {"error":"Undefined offset: 0"} 不知道為啥，會員端進正常
+2025-10-09T16:40:54.154885+0800 - ERROR - SITE: el, DEVICE: PC, GAME: dream_game, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(68e77515e8c17)"}} 密碼多空白問題
+2025-10-09T16:40:54.962063+0800 - ERROR - SITE: el, DEVICE: MOBILE, GAME: dream_game, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(68e77516ba916)"}} 密碼多空白問題
+2025-10-09T16:49:04.261596+0800 - ERROR - SITE: ep, DEVICE: PC, GAME: fun_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68e777003152c)"} 已加白
+2025-10-09T16:49:05.076546+0800 - ERROR - SITE: ep, DEVICE: MOBILE, GAME: fun_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68e7770104b2c)"} 已加白
+2025-10-09T16:52:22.272607+0800 - ERROR - SITE: eq, DEVICE: MOBILE, GAME: ob_slot, MES: {"error":"系統異常，煩請聯繫客服。(68e777c635f70)"} 待解決，API訪問太頻繁問題
+2025-10-09T17:00:24.384182+0800 - ERROR - SITE: eu, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(68e779a7dd689)"} 上次問題沒解決
+2025-10-09T17:00:25.511076+0800 - ERROR - SITE: eu, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(68e779a9133fd)"} 上次問題沒解決
+
+2025-10-13T10:40:58.573902+0800 - ERROR - SITE: cx, DEVICE: PC, GAME: sa_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68ec66ba64af8)"}
+2025-10-13T10:40:59.491971+0800 - ERROR - SITE: cx, DEVICE: MOBILE, GAME: sa_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68ec66bb4bff6)"}
+2025-10-13T10:42:50.074401+0800 - ERROR - SITE: cx, DEVICE: MOBILE, GAME: ob_slot, MES: {"error":"系統異常，煩請聯繫客服。(68ec672a04096)"}
+2025-10-13T10:47:41.225242+0800 - ERROR - SITE: dh, DEVICE: PC, GAME: sa_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68ec684d03181)"}
+2025-10-13T10:56:12.944398+0800 - ERROR - SITE: dq, DEVICE: MOBILE, GAME: sa_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68ec6a4cc49be)"}
+2025-10-13T10:58:22.321946+0800 - ERROR - SITE: ds, DEVICE: PC, GAME: sa_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68ec6ace28a2d)"}
+2025-10-13T10:58:23.130893+0800 - ERROR - SITE: ds, DEVICE: MOBILE, GAME: sa_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68ec6acef0050)"}4e7)"}
+2025-10-13T11:02:28.726457+0800 - ERROR - SITE: ds, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68ec6bc486254)"}
+2025-10-13T11:02:29.544194+0800 - ERROR - SITE: ds, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68ec6bc559f4a)"}
+2025-10-13T11:03:40.490940+0800 - ERROR - SITE: ee, DEVICE: PC, GAME: sa_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68ec6c0c42df2)"}
+2025-10-13T11:03:41.296108+0800 - ERROR - SITE: ee, DEVICE: MOBILE, GAME: sa_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68ec6c0d240a5)"}
+2025-10-13T11:06:39.663086+0800 - ERROR - SITE: ee, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68ec6cbf7333b)"}
+2025-10-13T11:06:40.525555+0800 - ERROR - SITE: ee, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68ec6cc0483d4)"}
+2025-10-13T11:09:52.812182+0800 - ERROR - SITE: eg, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68ec6d8099438)"}
+2025-10-13T11:09:53.602283+0800 - ERROR - SITE: eg, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68ec6d8167521)"}
+2025-10-13T11:10:31.277054+0800 - ERROR - SITE: eg, DEVICE: PC, GAME: wm_casino, MES: {"error":"系統異常，煩請聯繫客服。(68ec6d990f718)"}
+2025-10-13T11:10:46.206889+0800 - ERROR - SITE: eg, DEVICE: MOBILE, GAME: wm_casino, MES: {"error":"系統異常，煩請聯繫客服。(68ec6da7f356e)"}
+2025-10-13T11:13:13.203151+0800 - ERROR - SITE: eh, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68ec6e49011c7)"}
+2025-10-13T11:13:14.022731+0800 - ERROR - SITE: eh, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68ec6e49ca353)"}
+2025-10-13T11:14:06.709827+0800 - ERROR - SITE: ek, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68ec6e7e80d3c)"}
+2025-10-13T11:14:07.568888+0800 - ERROR - SITE: ek, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68ec6e7f5dae7)"}
+2025-10-13T11:17:53.362827+0800 - ERROR - SITE: eo, DEVICE: PC, GAME: wm_casino, MES: {"error":"系統異常，煩請聯繫客服。(68ec6f5325b74)"}
+2025-10-13T11:18:08.222734+0800 - ERROR - SITE: eo, DEVICE: MOBILE, GAME: wm_casino, MES: {"error":"系統異常，煩請聯繫客服。(68ec6f6200520)"}
+2025-10-13T11:20:10.352382+0800 - ERROR - SITE: eo, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68ec6fea29b75)"}
+2025-10-13T11:20:11.203941+0800 - ERROR - SITE: eo, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68ec6feaeb41e)"}
+2025-10-13T11:21:31.935086+0800 - ERROR - SITE: ep, DEVICE: PC, GAME: wm_casino, MES: {"error":"系統異常，煩請聯繫客服。(68ec702dae373)"}
+2025-10-13T11:21:46.441134+0800 - ERROR - SITE: ep, DEVICE: MOBILE, GAME: wm_casino, MES: {"error":"系統異常，煩請聯繫客服。(68ec703c3b5d5)"}
+2025-10-13T11:23:18.306791+0800 - ERROR - SITE: ep, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68ec70a6218ef)"}
+2025-10-13T11:23:19.137210+0800 - ERROR - SITE: ep, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68ec70a6ea0af)"}
+2025-10-13T11:24:43.129735+0800 - ERROR - SITE: eq, DEVICE: PC, GAME: wm_casino, MES: {"error":"系統異常，煩請聯繫客服。(68ec70ecdb8bc)"}
+2025-10-13T11:24:58.020632+0800 - ERROR - SITE: eq, DEVICE: MOBILE, GAME: wm_casino, MES: {"error":"系統異常，煩請聯繫客服。(68ec70fbc49cb)"}
+2025-10-13T11:25:24.252610+0800 - ERROR - SITE: eq, DEVICE: PC, GAME: yabo_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68ec71212b096)"}
+2025-10-13T11:29:18.506970+0800 - ERROR - SITE: es, DEVICE: PC, GAME: wm_casino, MES: {"error":"系統異常，煩請聯繫客服。(68ec7200420e0)"}
+2025-10-13T11:29:33.359462+0800 - ERROR - SITE: es, DEVICE: MOBILE, GAME: wm_casino, MES: {"error":"系統異常，煩請聯繫客服。(68ec720f22e6b)"}
+2025-10-13T11:30:00.679200+0800 - ERROR - SITE: es, DEVICE: MOBILE, GAME: golden_poker, MES: {"error":"Undefined offset: 0"}
+2025-10-13T11:31:13.102545+0800 - ERROR - SITE: es, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68ec7280e21b4)"}
+2025-10-13T11:31:13.909022+0800 - ERROR - SITE: es, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68ec7281b19d6)"}
+2025-10-13T11:32:14.170002+0800 - ERROR - SITE: et, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68ec72bdf14be)"}
+2025-10-13T11:32:14.963942+0800 - ERROR - SITE: et, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68ec72bebf76e)"}
+2025-10-13T11:33:36.577611+0800 - ERROR - SITE: eu, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(68ec731047c00)"}
+2025-10-13T11:33:37.429630+0800 - ERROR - SITE: eu, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(68ec731130062)"}
+2025-10-13T11:33:40.210879+0800 - ERROR - SITE: eu, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68ec731407f77)"}
+2025-10-13T11:33:40.967732+0800 - ERROR - SITE: eu, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68ec7314c1c7c)"}
+2025-10-13T14:14:38.964509+0800 - ERROR - SITE: es, DEVICE: MOBILE, GAME: all_bet, MES: {"error":"系統異常，煩請聯繫客服。(68ec98b0db5f4)"}
+2025-10-13T14:15:36.154920+0800 - ERROR - SITE: es, DEVICE: PC, GAME: golden_poker, MES: {"error":"Undefined offset: 0"}
+2025-10-13T14:15:37.003815+0800 - ERROR - SITE: es, DEVICE: MOBILE, GAME: golden_poker, MES: {"error":"Undefined offset: 0"}
+2025-10-13T14:22:52.643897+0800 - ERROR - SITE: es, DEVICE: PC, GAME: golden_poker, MES: {"error":"Undefined offset: 0"}
+2025-10-13T14:24:04.557683+0800 - ERROR - SITE: es, DEVICE: PC, GAME: baison_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68ec9b047130a)"}
+2025-10-13T14:24:05.246785+0800 - ERROR - SITE: es, DEVICE: MOBILE, GAME: baison_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68ec9b0526a02)"}
+2025-10-13T14:39:33.034501+0800 - ERROR - SITE: es, DEVICE: PC, GAME: baison_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68ec9ea4e3d43)"}
+2025-10-13T14:39:33.807083+0800 - ERROR - SITE: es, DEVICE: MOBILE, GAME: baison_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68ec9ea5a27d3)"}
+2025-10-13T14:46:35.220283+0800 - ERROR - SITE: es, DEVICE: PC, GAME: baison_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68eca04b1c8bb)"}
+2025-10-13T14:46:35.994577+0800 - ERROR - SITE: es, DEVICE: MOBILE, GAME: baison_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68eca04bdcf11)"}
+2025-10-14T10:49:43.951383+0800 - ERROR - SITE: es, DEVICE: PC, GAME: baison_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68edba47c86ef)"}
+2025-10-14T10:49:44.738682+0800 - ERROR - SITE: es, DEVICE: MOBILE, GAME: baison_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68edba489c958)"}
+2025-10-14T11:03:20.521637+0800 - ERROR - SITE: es, DEVICE: PC, GAME: golden_poker, MES: {"error":"Undefined offset: 0"}
+2025-10-14T11:03:21.374769+0800 - ERROR - SITE: es, DEVICE: MOBILE, GAME: golden_poker, MES: {"error":"Undefined offset: 0"}
+2025-10-14T11:04:36.806646+0800 - ERROR - SITE: es, DEVICE: PC, GAME: baison_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68edbdc4a27fa)"}
+2025-10-14T11:04:37.550056+0800 - ERROR - SITE: es, DEVICE: MOBILE, GAME: baison_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68edbdc5727f5)"} 以上皆解決
+
+2025-10-14T15:51:56.361913+0800 - ERROR - SITE: cx, DEVICE: PC, GAME: bt_slot, MES: {"error":"系統異常，煩請聯繫客服。(68ee011c23da5)"} 維護中
+2025-10-14T15:51:57.333131+0800 - ERROR - SITE: cx, DEVICE: MOBILE, GAME: bt_slot, MES: {"error":"系統異常，煩請聯繫客服。(68ee011d18e34)"} 維護中
+2025-10-14T16:35:36.890253+0800 - ERROR - SITE: el, DEVICE: PC, GAME: all_bet, MES: {"error":"系統異常，煩請聯繫客服。(68ee0b3ac8b0a)"} 可能是維護，後續進正常
+2025-10-14T16:45:36.067218+0800 - ERROR - SITE: ep, DEVICE: MOBILE, GAME: golden_poker, MES: {"error":"Undefined offset: 0"} 拉基問題不管
+2025-10-14T16:46:25.516193+0800 - ERROR - SITE: ep, DEVICE: PC, GAME: baison_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68ee0de1667a2)"} 信用站沒換key的問題
+2025-10-14T16:46:25.952797+0800 - ERROR - SITE: ep, DEVICE: MOBILE, GAME: baison_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68ee0de1d34d4)"} 信用站沒換key的問題
+2025-10-14T16:56:14.697917+0800 - ERROR - SITE: es, DEVICE: PC, GAME: baison_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68ee102e95ab1)"} 信用站沒換key的問題
+2025-10-14T16:56:15.464551+0800 - ERROR - SITE: es, DEVICE: MOBILE, GAME: baison_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68ee102f5ab05)"} 信用站沒換key的問題
+2025-10-15T10:07:24.207896+0800 - ERROR - SITE: ep, DEVICE: MOBILE, GAME: golden_poker, MES: {"error":"Undefined offset: 0"}
+2025-10-16T10:06:46.923424+0800 - ERROR - SITE: dq, DEVICE: MOBILE, GAME: ob_slot, MES: {"error":"系統異常，煩請聯繫客服。(68f05336cdde1)"} 請求頻繁
+
+2025-10-20T10:36:54.520169+0800 - ERROR - SITE: cu, DEVICE: PC, GAME: be_live, MES: {"error":"系統異常，煩請聯繫客服。(68f5a0463fb36)"}
+2025-10-20T10:36:55.018182+0800 - ERROR - SITE: cu, DEVICE: MOBILE, GAME: be_live, MES: {"error":"系統異常，煩請聯繫客服。(68f5a046c084b)"}
+2025-10-20T10:51:41.357566+0800 - ERROR - SITE: dk, DEVICE: PC, GAME: be_live, MES: {"error":"系統異常，煩請聯繫客服。(68f5a3bd1be24)"}
+2025-10-20T10:51:41.905185+0800 - ERROR - SITE: dk, DEVICE: MOBILE, GAME: be_live, MES: {"error":"系統異常，煩請聯繫客服。(68f5a3bd9e70e)"}
+2025-10-20T11:06:31.735581+0800 - ERROR - SITE: ds, DEVICE: PC, GAME: be_live, MES: {"error":"系統異常，煩請聯繫客服。(68f5a73750e76)"}
+2025-10-20T11:06:32.517256+0800 - ERROR - SITE: ds, DEVICE: MOBILE, GAME: be_live, MES: {"error":"系統異常，煩請聯繫客服。(68f5a7383fbf2)"}
+2025-10-20T11:07:59.245410+0800 - ERROR - SITE: ds, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68f5a78ee4e12)"}
+2025-10-20T11:08:00.328404+0800 - ERROR - SITE: ds, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68f5a78feaef8)"}
+2025-10-20T11:13:24.236818+0800 - ERROR - SITE: ee, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68f5a8d40ec63)"}
+2025-10-20T11:13:25.077742+0800 - ERROR - SITE: ee, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68f5a8d4dcc46)"}
+2025-10-20T11:16:23.481079+0800 - ERROR - SITE: eg, DEVICE: PC, GAME: be_live, MES: {"error":"系統異常，煩請聯繫客服。(68f5a9873a8ec)"}
+2025-10-20T11:16:24.344208+0800 - ERROR - SITE: eg, DEVICE: MOBILE, GAME: be_live, MES: {"error":"系統異常，煩請聯繫客服。(68f5a98818770)"}
+2025-10-20T11:17:20.685916+0800 - ERROR - SITE: eg, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68f5a9c07f1fa)"}
+2025-10-20T11:17:21.481906+0800 - ERROR - SITE: eg, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68f5a9c14aac7)"}
+2025-10-20T11:18:02.327238+0800 - ERROR - SITE: eg, DEVICE: PC, GAME: wm_casino, MES: {"error":"系統異常，煩請聯繫客服。(68f5a9dc1b952)"}
+2025-10-20T11:18:17.199170+0800 - ERROR - SITE: eg, DEVICE: MOBILE, GAME: wm_casino, MES: {"error":"系統異常，煩請聯繫客服。(68f5a9eaf229a)"}
+2025-10-20T11:21:15.936471+0800 - ERROR - SITE: eh, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68f5aaabbb4c9)"}
+2025-10-20T11:21:16.859484+0800 - ERROR - SITE: eh, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68f5aaaca2f99)"}
+2025-10-20T11:22:12.702455+0800 - ERROR - SITE: ek, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68f5aae482dcd)"}
+2025-10-20T11:22:13.537729+0800 - ERROR - SITE: ek, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68f5aae55b1cf)"}
+2025-10-20T11:26:51.471210+0800 - ERROR - SITE: eo, DEVICE: PC, GAME: wm_casino, MES: {"error":"系統異常，煩請聯繫客服。(68f5abed41a81)"}
+2025-10-20T11:27:06.349896+0800 - ERROR - SITE: eo, DEVICE: MOBILE, GAME: wm_casino, MES: {"error":"系統異常，煩請聯繫客服。(68f5abfc24537)"}
+2025-10-20T11:29:57.880248+0800 - ERROR - SITE: eo, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68f5acb5a7bd9)"}
+2025-10-20T11:29:58.695395+0800 - ERROR - SITE: eo, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68f5acb67a0ce)"}
+2025-10-20T11:31:22.218691+0800 - ERROR - SITE: ep, DEVICE: PC, GAME: wm_casino, MES: {"error":"系統異常，煩請聯繫客服。(68f5acfbf408e)"}
+2025-10-20T11:31:37.057885+0800 - ERROR - SITE: ep, DEVICE: MOBILE, GAME: wm_casino, MES: {"error":"系統異常，煩請聯繫客服。(68f5ad0acf6ed)"}
+2025-10-20T11:33:36.145371+0800 - ERROR - SITE: ep, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68f5ad8fcbbc1)"}
+2025-10-20T11:33:36.991009+0800 - ERROR - SITE: ep, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68f5ad90c7668)"}
+2025-10-20T11:35:08.331565+0800 - ERROR - SITE: eq, DEVICE: PC, GAME: wm_casino, MES: {"error":"系統異常，煩請聯繫客服。(68f5adde1e59f)"}
+2025-10-20T11:35:23.230043+0800 - ERROR - SITE: eq, DEVICE: MOBILE, GAME: wm_casino, MES: {"error":"系統異常，煩請聯繫客服。(68f5aded05ad2)"}
+2025-10-20T11:38:14.666606+0800 - ERROR - SITE: eq, DEVICE: PC, GAME: be_live, MES: {"error":"系統異常，煩請聯繫客服。(68f5aea65fd7a)"}
+2025-10-20T11:38:15.829704+0800 - ERROR - SITE: eq, DEVICE: MOBILE, GAME: be_live, MES: {"error":"系統異常，煩請聯繫客服。(68f5aea7729ce)"}
+2025-10-20T11:41:06.754421+0800 - ERROR - SITE: es, DEVICE: PC, GAME: wm_casino, MES: {"error":"系統異常，煩請聯繫客服。(68f5af448af9c)"}
+2025-10-20T11:41:21.597417+0800 - ERROR - SITE: es, DEVICE: MOBILE, GAME: wm_casino, MES: {"error":"系統異常，煩請聯繫客服。(68f5af535f60f)"}
+2025-10-20T11:43:25.538259+0800 - ERROR - SITE: es, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68f5afdd57218)"}
+2025-10-20T11:43:26.345025+0800 - ERROR - SITE: es, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68f5afde29553)"}
+2025-10-20T11:44:50.947731+0800 - ERROR - SITE: et, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68f5b032b88fd)"}
+2025-10-20T11:44:51.757558+0800 - ERROR - SITE: et, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68f5b0338fc02)"}
+2025-10-20T11:46:46.371460+0800 - ERROR - SITE: eu, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68f5b0a62cee2)"}
+2025-10-20T11:46:47.208024+0800 - ERROR - SITE: eu, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68f5b0a707f76)"} 以上全部維護
+2025-10-27T10:49:30.272991+0800 - ERROR - SITE: cx, DEVICE: PC, GAME: sa_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68feddba0de0b)"}
+2025-10-27T10:49:31.024974+0800 - ERROR - SITE: cx, DEVICE: MOBILE, GAME: sa_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68feddbad6b0d)"}
+2025-10-27T10:54:10.661029+0800 - ERROR - SITE: db, DEVICE: PC, GAME: q_tech, MES: {"error":"系統異常，煩請聯繫客服。(68feded265f21)"}
+2025-10-27T10:54:11.545039+0800 - ERROR - SITE: db, DEVICE: MOBILE, GAME: q_tech, MES: {"error":"系統異常，煩請聯繫客服。(68feded34b64a)"}
+2025-10-27T10:57:46.843834+0800 - ERROR - SITE: dh, DEVICE: PC, GAME: sa_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68fedfaaab23f)"}
+2025-10-27T10:57:47.614760+0800 - ERROR - SITE: dh, DEVICE: MOBILE, GAME: sa_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68fedfab712e1)"}
+2025-10-27T10:58:47.786866+0800 - ERROR - SITE: dk, DEVICE: PC, GAME: q_tech, MES: {"error":"系統異常，煩請聯繫客服。(68fedfe75d7f3)"}
+2025-10-27T10:58:48.391042+0800 - ERROR - SITE: dk, DEVICE: MOBILE, GAME: q_tech, MES: {"error":"系統異常，煩請聯繫客服。(68fedfe822b3b)"}
+2025-10-27T11:03:51.364713+0800 - ERROR - SITE: dn, DEVICE: PC, GAME: q_tech, MES: {"error":"系統異常，煩請聯繫客服。(68fee1171fc30)"}
+2025-10-27T11:03:52.301730+0800 - ERROR - SITE: dn, DEVICE: MOBILE, GAME: q_tech, MES: {"error":"系統異常，煩請聯繫客服。(68fee1180d083)"}
+2025-10-27T11:09:20.855674+0800 - ERROR - SITE: dq, DEVICE: PC, GAME: sa_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68fee260a9694)"}
+2025-10-27T11:09:21.684379+0800 - ERROR - SITE: dq, DEVICE: MOBILE, GAME: sa_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68fee2617b8ab)"}
+2025-10-27T11:09:51.252120+0800 - ERROR - SITE: dq, DEVICE: PC, GAME: q_tech, MES: {"error":"系統異常，煩請聯繫客服。(68fee27e97503)"}
+2025-10-27T11:09:52.096032+0800 - ERROR - SITE: dq, DEVICE: MOBILE, GAME: q_tech, MES: {"error":"系統異常，煩請聯繫客服。(68fee27fd04b6)"}
+2025-10-27T11:12:11.320434+0800 - ERROR - SITE: ds, DEVICE: PC, GAME: sa_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68fee30b28fdd)"}
+2025-10-27T11:12:12.132537+0800 - ERROR - SITE: ds, DEVICE: MOBILE, GAME: sa_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68fee30bf0d58)"}
+2025-10-27T11:12:37.021435+0800 - ERROR - SITE: ds, DEVICE: PC, GAME: q_tech, MES: {"error":"系統異常，煩請聯繫客服。(68fee32464c7a)"}
+2025-10-27T11:12:37.949524+0800 - ERROR - SITE: ds, DEVICE: MOBILE, GAME: q_tech, MES: {"error":"系統異常，煩請聯繫客服。(68fee325a50af)"}
+2025-10-27T11:16:56.560223+0800 - ERROR - SITE: ds, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68fee428604f9)"}
+2025-10-27T11:16:57.368220+0800 - ERROR - SITE: ds, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68fee42930ccd)"}
+2025-10-27T11:18:24.172737+0800 - ERROR - SITE: ee, DEVICE: PC, GAME: sa_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68fee47fb1dcb)"}
+2025-10-27T11:18:24.628999+0800 - ERROR - SITE: ee, DEVICE: MOBILE, GAME: sa_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68fee480773bc)"}
+2025-10-27T11:18:47.806632+0800 - ERROR - SITE: ee, DEVICE: PC, GAME: q_tech, MES: {"error":"系統異常，煩請聯繫客服。(68fee4973598e)"}
+2025-10-27T11:18:48.711771+0800 - ERROR - SITE: ee, DEVICE: MOBILE, GAME: q_tech, MES: {"error":"系統異常，煩請聯繫客服。(68fee49875c29)"}
+2025-10-27T11:22:17.478304+0800 - ERROR - SITE: ee, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68fee56928549)"}
+2025-10-27T11:22:18.421333+0800 - ERROR - SITE: ee, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68fee56a1edca)"}
+2025-10-27T11:23:44.834546+0800 - ERROR - SITE: eg, DEVICE: PC, GAME: q_tech, MES: {"error":"系統異常，煩請聯繫客服。(68fee5a2bb4c3)"}
+2025-10-27T11:26:49.389462+0800 - ERROR - SITE: eg, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68fee67935810)"}
+2025-10-27T11:26:50.210472+0800 - ERROR - SITE: eg, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68fee67a029a2)"}
+2025-10-27T11:29:47.681103+0800 - ERROR - SITE: eh, DEVICE: PC, GAME: q_tech, MES: {"error":"系統異常，煩請聯繫客服。(68fee70d96ec1)"}
+2025-10-27T11:29:48.481121+0800 - ERROR - SITE: eh, DEVICE: MOBILE, GAME: q_tech, MES: {"error":"系統異常，煩請聯繫客服。(68fee72c3fc0a)"}
+2025-10-27T11:31:17.254036+0800 - ERROR - SITE: eh, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68fee78510f3f)"}
+2025-10-27T11:31:18.021050+0800 - ERROR - SITE: eh, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68fee785d03c6)"}
+2025-10-27T11:32:55.742480+0800 - ERROR - SITE: ek, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68fee7e78b8de)"}
+2025-10-27T11:32:56.628098+0800 - ERROR - SITE: ek, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68fee7e862025)"}
+2025-10-27T11:33:45.464105+0800 - ERROR - SITE: el, DEVICE: MOBILE, GAME: q_tech, MES: {"error":"系統異常，煩請聯繫客服。(68fee8182f27e)"}
+2025-10-27T11:35:44.127763+0800 - ERROR - SITE: en, DEVICE: PC, GAME: q_tech, MES: {"error":"系統異常，煩請聯繫客服。(68fee88fb85a3)"}
+2025-10-27T11:36:04.465065+0800 - ERROR - SITE: en, DEVICE: MOBILE, GAME: q_tech, MES: {"error":"系統異常，煩請聯繫客服。(68fee890d6a01)"}
+2025-10-27T11:37:43.568765+0800 - ERROR - SITE: eo, DEVICE: MOBILE, GAME: q_tech, MES: {"error":"系統異常，煩請聯繫客服。(68fee90753a9b)"}
+2025-10-27T11:40:39.487779+0800 - ERROR - SITE: eo, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68fee9b74bfe4)"}
+2025-10-27T11:40:40.343773+0800 - ERROR - SITE: eo, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68fee9b8295b4)"}
+2025-10-27T11:41:51.887967+0800 - ERROR - SITE: ep, DEVICE: PC, GAME: q_tech, MES: {"error":"系統異常，煩請聯繫客服。(68fee9fe4dc39)"}
+2025-10-27T11:41:52.761335+0800 - ERROR - SITE: ep, DEVICE: MOBILE, GAME: q_tech, MES: {"error":"系統異常，煩請聯繫客服。(68feea0081b98)"}
+2025-10-27T11:44:10.828582+0800 - ERROR - SITE: ep, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68feea8a9feed)"}
+2025-10-27T11:44:11.649052+0800 - ERROR - SITE: ep, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68feea8b72ba2)"}
+2025-10-27T11:44:39.685871+0800 - ERROR - SITE: eq, DEVICE: PC, GAME: sa_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68feeaa755ae4)"}
+2025-10-27T11:44:40.565995+0800 - ERROR - SITE: eq, DEVICE: MOBILE, GAME: sa_gaming, MES: {"error":"系統異常，煩請聯繫客服。(68feeaa859342)"}
+2025-10-27T11:45:35.231970+0800 - ERROR - SITE: eq, DEVICE: MOBILE, GAME: yabo_live, MES: {"error":"系統異常，煩請聯繫客服。(68feeadeef2eb)"}
+2025-10-27T11:51:34.270353+0800 - ERROR - SITE: es, DEVICE: MOBILE, GAME: golden_poker, MES: {"error":"Undefined offset: 0"}
+2025-10-27T11:52:54.466990+0800 - ERROR - SITE: es, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68feec9647924)"}
+2025-10-27T11:52:55.263964+0800 - ERROR - SITE: es, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68feec97180e8)"}
+2025-10-27T11:54:11.756032+0800 - ERROR - SITE: et, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68feece38e75a)"}
+2025-10-27T11:54:12.602988+0800 - ERROR - SITE: et, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68feece460ce3)"}
+2025-10-27T11:56:02.716512+0800 - ERROR - SITE: eu, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68feed528553a)"}
+2025-10-27T11:56:03.561263+0800 - ERROR - SITE: eu, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(68feed535c292)"}
+
+2025-12-08T11:18:24.798342+0800 - ERROR - SITE: cu, DEVICE: PC, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(6936437fbc9f4)"} 自己好了
+2025-12-08T11:18:26.000029+0800 - ERROR - SITE: cu, DEVICE: MOBILE, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(69364381713bb)"} 自己好了
+2025-12-08T11:18:29.067056+0800 - ERROR - SITE: cx, DEVICE: PC, GAME: sa_gaming, MES: {"error":"系統異常，煩請聯繫客服。(69364384d1552)"} 維護中
+2025-12-08T11:18:29.896956+0800 - ERROR - SITE: cx, DEVICE: MOBILE, GAME: sa_gaming, MES: {"error":"系統異常，煩請聯繫客服。(69364385b5ee3)"} 維護中
+2025-12-08T11:28:21.496582+0800 - ERROR - SITE: dh, DEVICE: PC, GAME: sa_gaming, MES: {"error":"系統異常，煩請聯繫客服。(693645d546217)"} 維護中
+2025-12-08T11:28:22.281287+0800 - ERROR - SITE: dh, DEVICE: MOBILE, GAME: sa_gaming, MES: {"error":"系統異常，煩請聯繫客服。(693645d62041a)"} 維護中
+2025-12-08T11:31:08.793157+0800 - ERROR - SITE: dk, DEVICE: PC, GAME: rcg_live_v2, MES: {"errors":{"message":["「目標」錢包對應遊戲館維護中"]}} 維護中
+2025-12-08T11:31:09.399362+0800 - ERROR - SITE: dk, DEVICE: MOBILE, GAME: rcg_live_v2, MES: {"errors":{"message":["「目標」錢包對應遊戲館維護中"]}} 維護中
+2025-12-08T11:40:33.687143+0800 - ERROR - SITE: dn, DEVICE: PC, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(693648b09ddac)"} 自己好了
+2025-12-08T11:40:37.019008+0800 - ERROR - SITE: dn, DEVICE: MOBILE, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(693648b3f090e)"} 自己好了
+2025-12-08T11:40:40.515285+0800 - ERROR - SITE: dq, DEVICE: PC, GAME: sa_gaming, MES: {"error":"系統異常，煩請聯繫客服。(693648b859e9a)"} 維護中
+2025-12-08T11:40:41.351783+0800 - ERROR - SITE: dq, DEVICE: MOBILE, GAME: sa_gaming, MES: {"error":"系統異常，煩請聯繫客服。(693648b92379a)"} 維護中
+2025-12-08T11:43:33.539479+0800 - ERROR - SITE: ds, DEVICE: PC, GAME: sa_gaming, MES: {"error":"系統異常，煩請聯繫客服。(693649655e05c)"} 維護中
+2025-12-08T11:43:34.402041+0800 - ERROR - SITE: ds, DEVICE: MOBILE, GAME: sa_gaming, MES: {"error":"系統異常，煩請聯繫客服。(693649663fb45)"} 維護中
+2025-12-08T11:48:46.357874+0800 - ERROR - SITE: ds, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(69364a9e2ee23)"} 維護中
+2025-12-08T11:48:47.263527+0800 - ERROR - SITE: ds, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(69364a9f1226d)"} 維護中
+2025-12-08T11:50:11.028462+0800 - ERROR - SITE: ee, DEVICE: PC, GAME: sa_gaming, MES: {"error":"系統異常，煩請聯繫客服。(69364af2d65d4)"} 維護中
+2025-12-08T11:50:11.904121+0800 - ERROR - SITE: ee, DEVICE: MOBILE, GAME: sa_gaming, MES: {"error":"系統異常，煩請聯繫客服。(69364af3a9e0f)"} 維護中
+2025-12-08T11:54:09.103675+0800 - ERROR - SITE: ee, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(69364be0bb0dc)"} 維護中
+2025-12-08T11:54:09.967832+0800 - ERROR - SITE: ee, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(69364be1bec4a)"} 維護中
+2025-12-08T11:58:11.974002+0800 - ERROR - SITE: eg, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(69364cd39de25)"} 維護中
+2025-12-08T11:58:12.984321+0800 - ERROR - SITE: eg, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(69364cd4a08da)"} 維護中
+2025-12-08T11:58:55.120324+0800 - ERROR - SITE: eg, DEVICE: PC, GAME: wm_casino, MES: {"error":"系統異常，煩請聯繫客服。(69364cf0df911)"} 維護中
+2025-12-08T11:59:09.988354+0800 - ERROR - SITE: eg, DEVICE: MOBILE, GAME: wm_casino, MES: {"error":"系統異常，煩請聯繫客服。(69364cffbd03a)"} 維護中
+2025-12-08T12:00:46.302133+0800 - ERROR - SITE: eg, DEVICE: PC, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(69364d6d0e45c)"}
+2025-12-08T12:00:50.534021+0800 - ERROR - SITE: eg, DEVICE: MOBILE, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(69364d70a3b98)"} 維護中
+2025-12-08T12:02:33.903755+0800 - ERROR - SITE: eh, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(69364dd9acd17)"}維護中
+2025-12-08T12:02:34.792318+0800 - ERROR - SITE: eh, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(69364dda91ec2)"} 維護中
+2025-12-08T12:02:46.084190+0800 - ERROR - SITE: eh, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69364de5d3516)"} 維護中 
+2025-12-08T12:02:46.936474+0800 - ERROR - SITE: eh, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69364de6b6425)"}維護中
+2025-12-08T12:03:52.075071+0800 - ERROR - SITE: ek, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(69364e27dbfe1)"} 維護中
+2025-12-08T12:03:52.588150+0800 - ERROR - SITE: ek, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(69364e2867174)"} 維護中
+2025-12-08T12:05:45.575271+0800 - ERROR - SITE: el, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69364e995610b)"} 維護中
+2025-12-08T12:05:46.242566+0800 - ERROR - SITE: el, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69364e9a034b6)"} 維護中
+2025-12-08T12:07:21.993751+0800 - ERROR - SITE: en, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69364ef9ba36c)"} 維護中
+2025-12-08T12:07:22.872606+0800 - ERROR - SITE: en, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69364efaa0d50)"} 維護中
+2025-12-08T12:07:29.062007+0800 - ERROR - SITE: en, DEVICE: PC, GAME: booongo_game, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(69364f00dbc70)"}} 帳號問題
+2025-12-08T12:07:29.933410+0800 - ERROR - SITE: en, DEVICE: MOBILE, GAME: booongo_game, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(69364f01bb017)"}} 帳號問題
+2025-12-08T12:11:07.477246+0800 - ERROR - SITE: eo, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(69364fdb48028)"} 維護中
+2025-12-08T12:11:08.309628+0800 - ERROR - SITE: eo, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(69364fdc1f3e0)"} 維護中
+2025-12-08T12:14:22.163797+0800 - ERROR - SITE: ep, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(6936509de3eb7)"} 維護中
+2025-12-08T12:14:22.684021+0800 - ERROR - SITE: ep, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(6936509e78155)"} 維護中
+2025-12-08T12:14:46.986112+0800 - ERROR - SITE: ep, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(693650b6c151b)"} 維護中
+2025-12-08T12:14:47.833934+0800 - ERROR - SITE: ep, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(693650b79c009)"} 維護中
+2025-12-08T12:14:51.012312+0800 - ERROR - SITE: eq, DEVICE: PC, GAME: sa_gaming, MES: {"error":"系統異常，煩請聯繫客服。(693650baca44a)"} 維護中
+2025-12-08T12:14:51.581642+0800 - ERROR - SITE: eq, DEVICE: MOBILE, GAME: sa_gaming, MES: {"error":"系統異常，煩請聯繫客服。(693650bb5e6f3)"} 維護中
+2025-12-08T12:15:50.229441+0800 - ERROR - SITE: eq, DEVICE: PC, GAME: wm_casino, MES: {"error":"系統異常，煩請聯繫客服。(693650e7f2766)"} 維護中
+2025-12-08T12:16:05.272016+0800 - ERROR - SITE: eq, DEVICE: MOBILE, GAME: wm_casino, MES: {"error":"系統異常，煩請聯繫客服。(693650f70e6a7)"} 維護中
+2025-12-08T12:21:46.066580+0800 - ERROR - SITE: es, DEVICE: PC, GAME: golden_poker, MES: {"error":"Undefined offset: 0"} 白癡問題
+2025-12-08T12:21:47.537341+0800 - ERROR - SITE: es, DEVICE: MOBILE, GAME: golden_poker, MES: {"error":"Undefined offset: 0"} 白癡問題
+2025-12-08T12:23:12.043154+0800 - ERROR - SITE: es, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(693652af9ff6b)"} 維護中
+2025-12-08T12:23:12.867591+0800 - ERROR - SITE: es, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(693652b0aaa73)"} 維護中
+2025-12-08T12:24:16.577723+0800 - ERROR - SITE: et, DEVICE: PC, GAME: yz_slot, MES: {"error":"錯誤，無相關資料"} 待確認
+2025-12-08T12:24:17.653016+0800 - ERROR - SITE: et, DEVICE: MOBILE, GAME: yz_slot, MES: {"error":"錯誤，無相關資料"} 待確認
+2025-12-08T12:24:36.990293+0800 - ERROR - SITE: et, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(6936530480503)"} 維護中
+2025-12-08T12:24:38.044421+0800 - ERROR - SITE: et, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69365305ac705)"} 維護中
+2025-12-08T12:26:26.089795+0800 - ERROR - SITE: eu, DEVICE: PC, GAME: yz_slot, MES: {"error":"錯誤，無相關資料"} 待確認
+2025-12-08T12:26:27.022634+0800 - ERROR - SITE: eu, DEVICE: MOBILE, GAME: yz_slot, MES: {"error":"錯誤，無相關資料"} 待確認
+2025-12-08T12:26:41.821336+0800 - ERROR - SITE: eu, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(693653819cdb0)"} 維護中
+2025-12-08T12:26:42.663917+0800 - ERROR - SITE: eu, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(693653827117e)"} 維護中
+2025-12-08T12:28:14.529676+0800 - ERROR - SITE: ev, DEVICE: PC, GAME: gr_poker, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(693653de26936)"}} 維護中
+2025-12-08T12:28:15.540746+0800 - ERROR - SITE: ev, DEVICE: MOBILE, GAME: gr_poker, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(693653df2894a)"}} 維護中
+2025-12-08T12:29:10.789788+0800 - ERROR - SITE: ev, DEVICE: PC, GAME: t9_live, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(6936541691e86)"}} 維護中
+2025-12-08T12:29:11.780998+0800 - ERROR - SITE: ev, DEVICE: MOBILE, GAME: t9_live, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(693654176bb1e)"}} 維護中
+2025-12-08T12:31:26.721309+0800 - ERROR - SITE: ew, DEVICE: PC, GAME: yz_slot, MES: {"error":"錯誤，無相關資料"}
+2025-12-08T12:31:27.598542+0800 - ERROR - SITE: ew, DEVICE: MOBILE, GAME: yz_slot, MES: {"error":"錯誤，無相關資料"}
+2025-12-08T12:31:43.075641+0800 - ERROR - SITE: ew, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(693654aeb63ad)"} 維護中
+2025-12-08T12:31:43.075641+0800 - ERROR - SITE: ew, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(693654aeb63ad)"} 維護中
+2025-12-08T12:31:43.963494+0800 - ERROR - SITE: ew, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(693654afb91a2)"}  維護中
+2025-12-08T12:32:28.587949+0800 - ERROR - SITE: ew, DEVICE: PC, GAME: bet1_slot, MES: {"error":"系統異常，煩請聯繫客服。(693654dc550d9)"} 帳號問題
+2025-12-08T12:32:29.462351+0800 - ERROR - SITE: ew, DEVICE: MOBILE, GAME: bet1_slot, MES: {"error":"系統異常，煩請聯繫客服。(693654dd39b95)"} 帳號問題
+2025-12-08T12:33:57.152965+0800 - ERROR - SITE: ey, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69365534bb967)"} 等等確認
+2025-12-08T12:33:58.124737+0800 - ERROR - SITE: ey, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69365535c67b7)"} 等等確認
+2025-12-08T12:34:27.834090+0800 - ERROR - SITE: ey, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(693655539b26f)"} 維護中 
+2025-12-08T12:34:28.765277+0800 - ERROR - SITE: ey, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(6936555489c81)"} 維護中
+2025-12-08T14:00:25.567394+0800 - ERROR - SITE: ex, DEVICE: PC, GAME: yz_slot, MES: {"error":"錯誤，無相關資料"}
+2025-12-08T14:00:26.479924+0800 - ERROR - SITE: ex, DEVICE: MOBILE, GAME: yz_slot, MES: {"error":"錯誤，無相關資料"}
+2025-12-08T14:00:32.235230+0800 - ERROR - SITE: ex, DEVICE: PC, GAME: atg_slot, MES: {"error":"系統異常，煩請聯繫客服。(69366980228b7)"} 商務問題
+2025-12-08T14:00:32.983379+0800 - ERROR - SITE: ex, DEVICE: MOBILE, GAME: atg_slot, MES: {"error":"系統異常，煩請聯繫客服。(69366980d9b75)"} 商務問題
+
+2025-12-09T11:51:54.587045+0800 - ERROR - SITE: en, DEVICE: PC, GAME: booongo_game, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(69379cda23e79)"}} 改即將開始了不管他
+2025-12-09T11:51:55.380942+0800 - ERROR - SITE: en, DEVICE: MOBILE, GAME: booongo_game, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(69379cdb365b1)"}} 改即將開始了不管他
+2025-12-09T12:01:31.888754+0800 - ERROR - SITE: eq, DEVICE: PC, GAME: yabo_live, MES: {"error":"系統異常，煩請聯繫客服。(69379f1b9b6f6)"} 可以了
+2025-12-09T12:08:26.047026+0800 - ERROR - SITE: es, DEVICE: PC, GAME: golden_poker, MES: {"error":"Undefined offset: 0"} 白癡問題
+2025-12-09T12:08:27.209640+0800 - ERROR - SITE: es, DEVICE: MOBILE, GAME: golden_poker, MES: {"error":"Undefined offset: 0"}
+2025-12-09T12:11:05.344137+0800 - ERROR - SITE: et, DEVICE: PC, GAME: yz_slot, MES: {"errors":{"message":"錯誤，會員資料重複"}} 白癡問題
+2025-12-09T12:11:06.282531+0800 - ERROR - SITE: et, DEVICE: MOBILE, GAME: yz_slot, MES: {"errors":{"message":"錯誤，會員資料重複"}} 白癡問題
+2025-12-09T12:20:30.684818+0800 - ERROR - SITE: ew, DEVICE: PC, GAME: bet1_slot, MES: {"error":"系統異常，煩請聯繫客服。(6937a38e6b54f)"}
+2025-12-09T12:20:31.568044+0800 - ERROR - SITE: ew, DEVICE: MOBILE, GAME: bet1_slot, MES: {"error":"系統異常，煩請聯繫客服。(6937a38f52e51)"}
+2025-12-09T12:24:16.043791+0800 - ERROR - SITE: ey, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(6937a46fbb6e0)"}
+2025-12-09T12:24:16.980219+0800 - ERROR - SITE: ey, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(6937a470a22fb)"}
+
+2025-12-09T15:43:47.431752+0800 - ERROR - SITE: ew, DEVICE: PC, GAME: yz_slot, MES: {"errors":{"message":"錯誤，會員資料重複"}}
+2025-12-09T15:43:48.317655+0800 - ERROR - SITE: ew, DEVICE: MOBILE, GAME: yz_slot, MES: {"errors":{"message":"錯誤，會員資料重複"}}
+2025-12-09T15:44:47.508711+0800 - ERROR - SITE: ew, DEVICE: PC, GAME: bet1_slot, MES: {"error":"系統異常，煩請聯繫客服。(6937d36f3d15d)"}
+2025-12-09T15:44:48.458892+0800 - ERROR - SITE: ew, DEVICE: MOBILE, GAME: bet1_slot, MES: {"error":"系統異常，煩請聯繫客服。(6937d37035d5b)"}
+2025-12-09T15:48:36.347357+0800 - ERROR - SITE: ey, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(6937d45412c83)"}
+2025-12-09T15:48:37.389798+0800 - ERROR - SITE: ey, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(6937d45500f27)"}
+2025-12-09T15:48:44.936903+0800 - ERROR - SITE: ey, DEVICE: PC, GAME: yz_slot, MES: {"errors":{"message":"錯誤，會員資料重複"}}
+2025-12-09T15:48:45.730144+0800 - ERROR - SITE: ey, DEVICE: MOBILE, GAME: yz_slot, MES: {"errors":{"message":"錯誤，會員資料重複"}}
+
+2025-12-22T14:28:35.668511+0800 - ERROR - SITE: dk, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(6948e5136b8c8)"}
+2025-12-22T14:28:36.178813+0800 - ERROR - SITE: dk, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(6948e513eca92)"}
+2025-12-22T15:05:57.733757+0800 - ERROR - SITE: en, DEVICE: PC, GAME: booongo_game, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(6948edd5833ea)"}}
+2025-12-22T15:05:58.556141+0800 - ERROR - SITE: en, DEVICE: MOBILE, GAME: booongo_game, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(6948edd662f8c)"}}
+2025-12-22T15:15:49.338267+0800 - ERROR - SITE: es, DEVICE: PC, GAME: golden_poker, MES: {"error":"Undefined offset: 0"}
+2026-01-05T11:48:24.674779+0800 - ERROR - SITE: cu, DEVICE: PC, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(695b3488191cf)"}
+2026-01-05T11:48:26.650056+0800 - ERROR - SITE: cu, DEVICE: MOBILE, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(695b348a07ce3)"}
+2026-01-05T12:00:42.294884+0800 - ERROR - SITE: dk, DEVICE: MOBILE, GAME: ob_slot, MES: {"error":"系統異常，煩請聯繫客服。(695b376a3adfc)"}
+2026-01-05T12:08:56.700723+0800 - ERROR - SITE: dn, DEVICE: PC, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(695b39579a28a)"}
+2026-01-05T12:08:59.081745+0800 - ERROR - SITE: dn, DEVICE: MOBILE, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(695b395a13c4e)"}
+2026-01-05T12:16:07.962195+0800 - ERROR - SITE: ds, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(695b3b07a01cb)"}
+2026-01-05T12:16:08.801113+0800 - ERROR - SITE: ds, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(695b3b08966ea)"}
+2026-01-05T12:16:48.919444+0800 - ERROR - SITE: ds, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(695b3b30b8f0d)"}
+2026-01-05T12:16:49.770423+0800 - ERROR - SITE: ds, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(695b3b319291c)"}
+2026-01-05T12:21:16.933143+0800 - ERROR - SITE: ee, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(695b3c3cb629f)"}
+2026-01-05T12:21:17.750414+0800 - ERROR - SITE: ee, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(695b3c3d88d3e)"}
+2026-01-05T12:25:54.332211+0800 - ERROR - SITE: eg, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(695b3d5206c0b)"}
+2026-01-05T12:25:55.287287+0800 - ERROR - SITE: eg, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(695b3d52f0437)"}
+2026-01-05T12:27:02.356741+0800 - ERROR - SITE: eg, DEVICE: PC, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(695b3d95b1a0f)"}
+2026-01-05T12:27:04.631796+0800 - ERROR - SITE: eg, DEVICE: MOBILE, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(695b3d97b3793)"}
+2026-01-05T12:29:01.653161+0800 - ERROR - SITE: eh, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(695b3e0d3730e)"}
+2026-01-05T12:29:02.473509+0800 - ERROR - SITE: eh, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(695b3e0e475e7)"}
+2026-01-05T12:31:57.586775+0800 - ERROR - SITE: el, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(695b3ebd45761)"}
+2026-01-05T12:31:58.456610+0800 - ERROR - SITE: el, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(695b3ebe41649)"}
+2026-01-05T12:33:20.741673+0800 - ERROR - SITE: en, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(695b3f108870b)"}
+2026-01-05T12:33:21.600920+0800 - ERROR - SITE: en, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(695b3f116149e)"}
+2026-01-05T12:33:27.685058+0800 - ERROR - SITE: en, DEVICE: PC, GAME: booongo_game, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(695b3f1786c62)"}}
+2026-01-05T12:33:28.441442+0800 - ERROR - SITE: en, DEVICE: MOBILE, GAME: booongo_game, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(695b3f184a806)"}}
+2026-01-05T12:38:14.442417+0800 - ERROR - SITE: ep, DEVICE: PC, GAME: golden_poker, MES: {"error":"Undefined offset: 0"}
+2026-01-05T12:40:02.185525+0800 - ERROR - SITE: ep, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(695b40a1f2e29)"}
+2026-01-05T12:40:03.015590+0800 - ERROR - SITE: ep, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(695b40a2ca0a4)"}
+2026-01-05T12:41:16.386931+0800 - ERROR - SITE: es, DEVICE: PC, GAME: golden_poker, MES: {"error":"Undefined offset: 0"}
+2026-01-05T12:44:16.653930+0800 - ERROR - SITE: et, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(695b41a072c7b)"}
+2026-01-05T12:44:17.489003+0800 - ERROR - SITE: et, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(695b41a147e68)"}
+2026-01-05T12:46:09.039388+0800 - ERROR - SITE: eu, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(695b4210d1365)"}
+2026-01-05T12:46:10.264710+0800 - ERROR - SITE: eu, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(695b4211e1b01)"}
+2026-01-05T12:48:58.012784+0800 - ERROR - SITE: ev, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(695b42b9bca3c)"}
+2026-01-05T12:48:58.894831+0800 - ERROR - SITE: ev, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(695b42baaef7e)"}
+2026-01-05T12:51:07.412854+0800 - ERROR - SITE: ew, DEVICE: MOBILE, GAME: fun_gaming, MES: <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Unauthenticated</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Raleway:100,600" rel="stylesheet" type="text/css">
+
+    <!-- Styles -->
+    <style>
+        html, body {
+            background-color: #fff;
+            color: #636b6f;
+            font-family: 'Raleway', sans-serif;
+            font-weight: 100;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .full-height {
+            height: 100vh;
+        }
+
+        .flex-center {
+            align-items: center;
+            display: flex;
+            justify-content: center;
+        }
+
+        .position-ref {
+            position: relative;
+        }
+
+        .content {
+            text-align: center;
+        }
+
+        .title {
+            font-size: 36px;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+<div class="flex-center position-ref full-height">
+    <div class="content">
+        <div class="title">
+            æè­éæ, è«éæ°ç»å¥<br>
+        </div>
+    </div>
+</div>
+<script>
+  console.log("&quot;Unauthenticated.&quot;")
+</script>
+</body>
+</html>
+
+2026-01-19T11:03:36.881644+0800 - ERROR - SITE: cu, DEVICE: PC, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(696d9f084b829)"}
+2026-01-19T11:03:38.437893+0800 - ERROR - SITE: cu, DEVICE: MOBILE, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(696d9f09d3509)"}
+2026-01-19T11:05:52.568165+0800 - ERROR - SITE: cx, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(696d9f901b7a2)"}
+2026-01-19T11:05:53.489915+0800 - ERROR - SITE: cx, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(696d9f91317bf)"}
+2026-01-19T11:11:41.975058+0800 - ERROR - SITE: db, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(696da0ed922e9)"}
+2026-01-19T11:11:42.939157+0800 - ERROR - SITE: db, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(696da0ee9e3ab)"}
+2026-01-19T11:14:09.417849+0800 - ERROR - SITE: dh, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(696da18124eeb)"}
+2026-01-19T11:14:10.786846+0800 - ERROR - SITE: dh, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(696da182243b7)"}
+2026-01-19T11:21:15.749851+0800 - ERROR - SITE: dn, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(696da32b70b09)"}
+2026-01-19T11:21:16.685716+0800 - ERROR - SITE: dn, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(696da32c6271c)"}
+2026-01-19T11:24:42.552439+0800 - ERROR - SITE: dn, DEVICE: PC, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(696da3f93d954)"}
+2026-01-19T11:24:44.655081+0800 - ERROR - SITE: dn, DEVICE: MOBILE, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(696da3fbdc881)"}
+2026-01-19T11:27:29.975233+0800 - ERROR - SITE: dq, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(696da4a1a9377)"}
+2026-01-19T11:27:30.944054+0800 - ERROR - SITE: dq, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(696da4a29ed64)"}
+2026-01-19T11:30:38.662991+0800 - ERROR - SITE: ds, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(696da55e5646a)"}
+2026-01-19T11:30:39.670990+0800 - ERROR - SITE: ds, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(696da55f5a36a)"}
+2026-01-19T11:33:24.912545+0800 - ERROR - SITE: ds, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(696da604b5b71)"}
+2026-01-19T11:33:25.433602+0800 - ERROR - SITE: ds, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(696da60540933)"}
+2026-01-19T11:38:32.878580+0800 - ERROR - SITE: ee, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(696da738a8718)"}
+2026-01-19T11:38:34.208010+0800 - ERROR - SITE: ee, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(696da73a07684)"}
+2026-01-19T11:42:44.554857+0800 - ERROR - SITE: eg, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(696da8345e66d)"}
+2026-01-19T11:42:45.379848+0800 - ERROR - SITE: eg, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(696da83532be3)"}
+2026-01-19T11:43:31.361706+0800 - ERROR - SITE: eg, DEVICE: PC, GAME: wm_casino, MES: {"error":"系統異常，煩請聯繫客服。(696da855256d1)"}
+2026-01-19T11:43:46.237054+0800 - ERROR - SITE: eg, DEVICE: MOBILE, GAME: wm_casino, MES: {"error":"系統異常，煩請聯繫客服。(696da8640afbf)"}
+2026-01-19T11:45:12.788185+0800 - ERROR - SITE: eg, DEVICE: PC, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(696da8c77d302)"}
+2026-01-19T11:45:15.176196+0800 - ERROR - SITE: eg, DEVICE: MOBILE, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(696da8ca2c30d)"}
+2026-01-19T11:47:13.521624+0800 - ERROR - SITE: eh, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(696da941569bc)"}
+2026-01-19T11:47:14.501711+0800 - ERROR - SITE: eh, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(696da94251a5b)"}
+2026-01-19T11:48:10.758108+0800 - ERROR - SITE: ek, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(696da97a8e92c)"}
+2026-01-19T11:48:11.672989+0800 - ERROR - SITE: ek, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(696da97b78a77)"}
+2026-01-19T11:49:03.244421+0800 - ERROR - SITE: el, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(696da9aee1a54)"}
+2026-01-19T11:49:04.315808+0800 - ERROR - SITE: el, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(696da9afdda0d)"}
+2026-01-19T11:51:32.755433+0800 - ERROR - SITE: en, DEVICE: PC, GAME: booongo_game, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(696daa4492426)"}}
+2026-01-19T11:51:33.530069+0800 - ERROR - SITE: en, DEVICE: MOBILE, GAME: booongo_game, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(696daa455d6ea)"}}
+2026-01-19T11:52:23.636235+0800 - ERROR - SITE: eo, DEVICE: PC, GAME: wm_casino, MES: {"error":"系統異常，煩請聯繫客服。(696daa696aa3b)"}
+2026-01-19T11:52:38.472050+0800 - ERROR - SITE: eo, DEVICE: MOBILE, GAME: wm_casino, MES: {"error":"系統異常，煩請聯繫客服。(696daa7842041)"}
+2026-01-19T11:54:30.562805+0800 - ERROR - SITE: eo, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(696daaf660bd2)"}
+2026-01-19T11:54:31.022892+0800 - ERROR - SITE: eo, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(696daaf6d2be6)"}
+2026-01-19T11:55:56.077648+0800 - ERROR - SITE: ep, DEVICE: PC, GAME: wm_casino, MES: {"error":"系統異常，煩請聯繫客服。(696dab3dd1127)"}
+2026-01-19T11:56:10.937591+0800 - ERROR - SITE: ep, DEVICE: MOBILE, GAME: wm_casino, MES: {"error":"系統異常，煩請聯繫客服。(696dab4cb16e1)"}
+2026-01-19T11:56:44.341498+0800 - ERROR - SITE: ep, DEVICE: PC, GAME: golden_poker, MES: {"error":"Undefined offset: 0"}
+2026-01-19T11:57:56.056014+0800 - ERROR - SITE: ep, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(696dabc3d6c1f)"}
+2026-01-19T11:57:56.523724+0800 - ERROR - SITE: ep, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(696dabc4567cf)"}
+2026-01-19T11:59:43.519089+0800 - ERROR - SITE: et, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(696dac2f547b8)"}
+2026-01-19T11:59:44.315559+0800 - ERROR - SITE: et, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(696dac3025cc0)"}
+2026-01-19T12:01:24.227771+0800 - ERROR - SITE: eu, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(696dac940a8f4)"}
+2026-01-19T12:01:25.058919+0800 - ERROR - SITE: eu, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(696dac94d485c)"}
+2026-01-19T12:01:25.870778+0800 - ERROR - SITE: eu, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(696dac95aa5fb)"}
+2026-01-19T12:01:26.867854+0800 - ERROR - SITE: eu, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(696dac9687646)"}
+2026-01-19T12:03:51.885408+0800 - ERROR - SITE: ev, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(696dad2786b9b)"}
+2026-01-19T12:03:52.713759+0800 - ERROR - SITE: ev, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(696dad287d955)"}
+2026-01-19T12:03:53.519992+0800 - ERROR - SITE: ev, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(696dad29538d7)"}
+2026-01-19T12:03:54.506946+0800 - ERROR - SITE: ev, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(696dad2a27412)"}
+2026-01-19T12:06:27.466049+0800 - ERROR - SITE: ew, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(696dadc340b7a)"}
+2026-01-19T12:06:28.341033+0800 - ERROR - SITE: ew, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(696dadc426367)"}
+2026-01-19T12:06:29.111046+0800 - ERROR - SITE: ew, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(696dadc4e7581)"}
+2026-01-19T12:06:29.949433+0800 - ERROR - SITE: ew, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(696dadc5b23e8)"}
+2026-01-19T12:09:33.062721+0800 - ERROR - SITE: ey, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(696dae7cd408e)"}
+2026-01-19T12:09:33.920765+0800 - ERROR - SITE: ey, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(696dae7db2b01)"}
+2026-02-02T13:41:15.616125+0800 - ERROR - SITE: cu, DEVICE: PC, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(698038fa7f3be)"}
+2026-02-02T13:41:17.284144+0800 - ERROR - SITE: cu, DEVICE: MOBILE, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(698038fc8815d)"}
+2026-02-02T13:43:47.940183+0800 - ERROR - SITE: cx, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(698039939aaa6)"}
+2026-02-02T13:43:49.116782+0800 - ERROR - SITE: cx, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69803994c59ed)"}
+2026-02-02T13:51:29.898673+0800 - ERROR - SITE: dh, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69803b618b05e)"}
+2026-02-02T13:51:30.842492+0800 - ERROR - SITE: dh, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69803b628853a)"}
+2026-02-02T13:51:31.415505+0800 - ERROR - SITE: dh, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69803b6336085)"}
+2026-02-02T13:51:31.963496+0800 - ERROR - SITE: dh, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69803b63bd6ab)"}
+2026-02-02T13:57:18.944978+0800 - ERROR - SITE: dk, DEVICE: PC, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(69803cbe1e2e3)"}
+2026-02-02T13:57:20.867851+0800 - ERROR - SITE: dk, DEVICE: MOBILE, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(69803cc0470d7)"}
+2026-02-02T14:00:04.591500+0800 - ERROR - SITE: dn, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69803d64492d3)"}
+2026-02-02T14:00:05.626790+0800 - ERROR - SITE: dn, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69803d6554ea9)"}
+2026-02-02T14:03:34.568647+0800 - ERROR - SITE: dn, DEVICE: PC, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(69803e35a4f3f)"}
+2026-02-02T14:03:36.637456+0800 - ERROR - SITE: dn, DEVICE: MOBILE, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(69803e3804306)"}
+2026-02-02T14:06:07.776831+0800 - ERROR - SITE: dq, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69803ecf73f30)"}
+2026-02-02T14:06:08.892525+0800 - ERROR - SITE: dq, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69803ed08fa5d)"}
+2026-02-02T14:09:13.524147+0800 - ERROR - SITE: ds, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69803f89356a5)"}
+2026-02-02T14:09:14.501207+0800 - ERROR - SITE: ds, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69803f8a2f953)"}
+2026-02-02T14:10:58.421994+0800 - ERROR - SITE: ds, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69803ff21d554)"}
+2026-02-02T14:10:59.507132+0800 - ERROR - SITE: ds, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69803ff330e76)"}
+2026-02-02T14:16:43.949845+0800 - ERROR - SITE: ee, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(6980414b9a1a4)"}
+2026-02-02T14:16:44.879536+0800 - ERROR - SITE: ee, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(6980414caa4ab)"}
+2026-02-02T14:22:01.055897+0800 - ERROR - SITE: eg, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69804288d3979)"}
+2026-02-02T14:22:02.035429+0800 - ERROR - SITE: eg, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69804289cff78)"}
+2026-02-02T14:23:29.585484+0800 - ERROR - SITE: eg, DEVICE: PC, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(698042e06ec55)"}
+2026-02-02T14:23:32.141350+0800 - ERROR - SITE: eg, DEVICE: MOBILE, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(698042e2ea58d)"}
+2026-02-02T14:25:50.944137+0800 - ERROR - SITE: eh, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(6980436e9664d)"}
+2026-02-02T14:25:51.550313+0800 - ERROR - SITE: eh, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(6980436f58b3f)"}
+2026-02-02T14:26:24.923591+0800 - ERROR - SITE: ek, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(6980439096a6d)"}
+2026-02-02T14:26:25.987376+0800 - ERROR - SITE: ek, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(698043918fa03)"}
+2026-02-02T14:27:09.076636+0800 - ERROR - SITE: el, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(698043bcc0283)"}
+2026-02-02T14:27:10.142894+0800 - ERROR - SITE: el, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(698043bdd17df)"}
+2026-02-02T14:27:47.978186+0800 - ERROR - SITE: el, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(698043e3c102b)"}
+2026-02-02T14:27:48.906515+0800 - ERROR - SITE: el, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(698043e4af793)"}
+2026-02-02T14:27:50.397300+0800 - ERROR - SITE: el, DEVICE: PC, GAME: leihuo_esport, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(698043e58d60d)"}}
+2026-02-02T14:27:51.497881+0800 - ERROR - SITE: el, DEVICE: MOBILE, GAME: leihuo_esport, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(698043e709681)"}}
+2026-02-02T14:28:02.099298+0800 - ERROR - SITE: el, DEVICE: PC, GAME: ameba, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(698043f2007de)"}}
+2026-02-02T14:28:02.907914+0800 - ERROR - SITE: el, DEVICE: MOBILE, GAME: ameba, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(698043f2c5c2b)"}}
+2026-02-02T14:28:04.276915+0800 - ERROR - SITE: el, DEVICE: PC, GAME: golden_poker, MES: {"errors":{"message":"API Error(698043f3be96a)"}}
+2026-02-02T14:28:05.446912+0800 - ERROR - SITE: el, DEVICE: MOBILE, GAME: golden_poker, MES: {"errors":{"message":"API Error(698043f515e49)"}}
+2026-02-02T14:28:06.434100+0800 - ERROR - SITE: el, DEVICE: PC, GAME: golden_slot, MES: {"errors":{"message":"API Error(698043f636148)"}}
+2026-02-02T14:28:07.850514+0800 - ERROR - SITE: el, DEVICE: MOBILE, GAME: golden_slot, MES: {"errors":{"message":"API Error(698043f722d66)"}}
+2026-02-02T14:28:36.583258+0800 - ERROR - SITE: el, DEVICE: PC, GAME: uu_slot, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(6980441463730)"}}
+2026-02-02T14:28:37.439413+0800 - ERROR - SITE: el, DEVICE: MOBILE, GAME: uu_slot, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(6980441541ad0)"}}
+2026-02-02T14:30:06.008271+0800 - ERROR - SITE: en, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(6980446dc435b)"}
+2026-02-02T14:30:06.874215+0800 - ERROR - SITE: en, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(6980446ea62a3)"}
+2026-02-02T14:30:12.998188+0800 - ERROR - SITE: en, DEVICE: PC, GAME: booongo_game, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(69804474d1cd7)"}}
+2026-02-02T14:30:13.774326+0800 - ERROR - SITE: en, DEVICE: MOBILE, GAME: booongo_game, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(698044759d983)"}}
+
+2026-02-02T14:54:25.590919+0800 - ERROR - SITE: ez, DEVICE: PC, GAME: fun_gaming, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(69804a2167206)"}}
+2026-02-02T14:58:29.909810+0800 - ERROR - SITE: ez, DEVICE: PC, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(69804b14a6fc0)"}
+2026-02-02T14:58:32.330144+0800 - ERROR - SITE: ez, DEVICE: MOBILE, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(69804b174a713)"}
+2026-02-02T15:07:16.595620+0800 - ERROR - SITE: el, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69804d2445bb9)"}
+2026-02-02T15:07:17.543634+0800 - ERROR - SITE: el, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69804d2538078)"}
+2026-03-02T11:15:39.260847+0800 - ERROR - SITE: cu, DEVICE: PC, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(69a500da1b462)"}
+2026-03-02T11:15:41.011144+0800 - ERROR - SITE: cu, DEVICE: MOBILE, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(69a500dc45dbb)"}
+2026-03-02T11:18:00.543036+0800 - ERROR - SITE: cx, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69a5016848388)"}
+2026-03-02T11:18:01.569634+0800 - ERROR - SITE: cx, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69a5016930b35)"}
+2026-03-02T11:20:08.810689+0800 - ERROR - SITE: cx, DEVICE: PC, GAME: ks_fish, MES: {"error":"遊戲館尚未上線"}
+2026-03-02T11:20:09.609239+0800 - ERROR - SITE: cx, DEVICE: MOBILE, GAME: ks_fish, MES: {"error":"遊戲館尚未上線"}
+2026-03-02T11:23:26.222222+0800 - ERROR - SITE: db, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69a502ade5781)"}
+2026-03-02T11:23:26.925801+0800 - ERROR - SITE: db, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69a502aea7e8d)"}
+2026-03-02T11:25:29.643197+0800 - ERROR - SITE: dh, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69a503294adc6)"}
+2026-03-02T11:25:30.690164+0800 - ERROR - SITE: dh, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69a5032a4e475)"}
+2026-03-02T11:30:26.161340+0800 - ERROR - SITE: dk, DEVICE: PC, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(69a504514b911)"}
+2026-03-02T11:30:28.011830+0800 - ERROR - SITE: dk, DEVICE: MOBILE, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(69a50453573f3)"}
+2026-03-02T11:32:57.346456+0800 - ERROR - SITE: dn, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69a504e913f49)"}
+2026-03-02T11:32:58.167304+0800 - ERROR - SITE: dn, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69a504e9bb4d6)"}
+2026-03-02T11:34:37.440530+0800 - ERROR - SITE: dn, DEVICE: PC, GAME: ks_fish, MES: {"error":"遊戲館尚未上線"}
+2026-03-02T11:34:37.909513+0800 - ERROR - SITE: dn, DEVICE: MOBILE, GAME: ks_fish, MES: {"error":"遊戲館尚未上線"}
+2026-03-02T11:36:02.488998+0800 - ERROR - SITE: dn, DEVICE: PC, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(69a505a19c240)"}
+2026-03-02T11:36:04.627834+0800 - ERROR - SITE: dn, DEVICE: MOBILE, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(69a505a356666)"}
+2026-03-02T11:38:28.325273+0800 - ERROR - SITE: dq, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69a50634136b8)"}
+2026-03-02T11:38:29.249891+0800 - ERROR - SITE: dq, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69a50634f3f8f)"}
+2026-03-02T11:38:50.233508+0800 - ERROR - SITE: dq, DEVICE: PC, GAME: ks_fish, MES: {"error":"遊戲館尚未上線"}
+2026-03-02T11:38:50.941906+0800 - ERROR - SITE: dq, DEVICE: MOBILE, GAME: ks_fish, MES: {"error":"遊戲館尚未上線"}
+2026-03-02T11:41:07.095852+0800 - ERROR - SITE: ds, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69a506d2cea84)"}
+2026-03-02T11:41:07.845125+0800 - ERROR - SITE: ds, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69a506d390589)"}
+2026-03-02T11:43:48.414387+0800 - ERROR - SITE: ds, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(69a507743c02f)"}
+2026-03-02T11:43:49.293123+0800 - ERROR - SITE: ds, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(69a507750c76a)"}
+2026-03-02T11:47:28.896605+0800 - ERROR - SITE: ee, DEVICE: PC, GAME: new_super_sport, MES: {"error":"遊戲館例行維護中"}
+2026-03-02T11:47:29.606619+0800 - ERROR - SITE: ee, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"遊戲館例行維護中"}
+2026-03-02T11:49:08.694761+0800 - ERROR - SITE: ee, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(69a508b47e2b3)"}
+2026-03-02T11:49:09.237731+0800 - ERROR - SITE: ee, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(69a508b511c7e)"}
+2026-03-02T11:49:40.668996+0800 - ERROR - SITE: eg, DEVICE: PC, GAME: new_super_sport, MES: {"error":"遊戲館例行維護中"}
+2026-03-02T11:49:41.363668+0800 - ERROR - SITE: eg, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"遊戲館例行維護中"}
+2026-03-02T11:53:02.515368+0800 - ERROR - SITE: eg, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(69a5099e56253)"}
+2026-03-02T11:53:03.321172+0800 - ERROR - SITE: eg, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(69a5099f24611)"}
+2026-03-02T11:53:45.445258+0800 - ERROR - SITE: eg, DEVICE: PC, GAME: wm_casino, MES: {"error":"系統異常，煩請聯繫客服。(69a509bb3d058)"}
+2026-03-02T11:54:00.297039+0800 - ERROR - SITE: eg, DEVICE: MOBILE, GAME: wm_casino, MES: {"error":"系統異常，煩請聯繫客服。(69a509ca151a2)"}
+2026-03-02T11:55:21.484768+0800 - ERROR - SITE: eg, DEVICE: PC, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(69a50a287d33b)"}
+2026-03-02T11:55:23.829296+0800 - ERROR - SITE: eg, DEVICE: MOBILE, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(69a50a2ad6ebd)"}
+2026-03-02T11:55:55.900720+0800 - ERROR - SITE: eh, DEVICE: PC, GAME: new_super_sport, MES: {"error":"遊戲館例行維護中"}
+2026-03-02T11:55:56.591457+0800 - ERROR - SITE: eh, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"遊戲館例行維護中"}
+2026-03-02T11:57:07.197559+0800 - ERROR - SITE: eh, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(69a50a9303932)"}
+2026-03-02T11:57:08.041154+0800 - ERROR - SITE: eh, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(69a50a93ce9e5)"}
+2026-03-02T11:57:35.540117+0800 - ERROR - SITE: ek, DEVICE: PC, GAME: new_super_sport, MES: {"error":"遊戲館例行維護中"}
+2026-03-02T11:57:36.280030+0800 - ERROR - SITE: ek, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"遊戲館例行維護中"}
+2026-03-02T11:57:54.088582+0800 - ERROR - SITE: ek, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(69a50ac1ce639)"}
+2026-03-02T11:57:54.963293+0800 - ERROR - SITE: ek, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(69a50ac2bd9f4)"}
+2026-03-02T11:58:21.209171+0800 - ERROR - SITE: el, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69a50adcd2a7a)"}
+2026-03-02T11:58:22.430197+0800 - ERROR - SITE: el, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69a50addd238c)"}
+2026-03-02T11:58:32.095509+0800 - ERROR - SITE: el, DEVICE: PC, GAME: rk5_slot, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(69a50ae804d3d)"}}
+2026-03-02T11:58:32.825320+0800 - ERROR - SITE: el, DEVICE: MOBILE, GAME: rk5_slot, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(69a50ae8b2f3c)"}}
+2026-03-02T11:59:32.631489+0800 - ERROR - SITE: el, DEVICE: PC, GAME: wm_casino, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(69a50b166b51a)"}}
+2026-03-02T11:59:47.538574+0800 - ERROR - SITE: el, DEVICE: MOBILE, GAME: wm_casino, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(69a50b254c582)"}}
+2026-03-02T11:59:55.198901+0800 - ERROR - SITE: el, DEVICE: MOBILE, GAME: leihuo_esport, MES: {"error":"系統異常，煩請聯繫客服。(69a50b3a764a4)"}
+2026-03-02T12:00:29.593433+0800 - ERROR - SITE: el, DEVICE: PC, GAME: golden_slot, MES: {"error":"Undefined offset: 0"}
+2026-03-02T12:02:39.139076+0800 - ERROR - SITE: en, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69a50bdee4b90)"}
+2026-03-02T12:02:39.980713+0800 - ERROR - SITE: en, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69a50bdfbf83d)"}
+2026-03-02T12:02:47.962233+0800 - ERROR - SITE: en, DEVICE: PC, GAME: booongo_game, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(69a50be7c89a2)"}}
+2026-03-02T12:02:48.699892+0800 - ERROR - SITE: en, DEVICE: MOBILE, GAME: booongo_game, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(69a50be88a08b)"}}
+2026-03-02T12:05:15.584341+0800 - ERROR - SITE: eo, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(69a50c7b641c7)"}
+2026-03-02T12:05:16.405101+0800 - ERROR - SITE: eo, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(69a50c7c37bb6)"}
+2026-03-02T12:07:30.511424+0800 - ERROR - SITE: ep, DEVICE: MOBILE, GAME: golden_poker, MES: {"error":"Undefined offset: 0"}
+2026-03-02T12:08:38.489796+0800 - ERROR - SITE: ep, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(69a50d464c0f1)"}
+2026-03-02T12:08:39.328475+0800 - ERROR - SITE: ep, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(69a50d4726508)"}
+2026-03-02T12:09:00.537993+0800 - ERROR - SITE: ep, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69a50d5c55cad)"}
+2026-03-02T12:09:01.092477+0800 - ERROR - SITE: ep, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69a50d5cd6165)"}
+2026-03-02T12:10:07.748975+0800 - ERROR - SITE: et, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69a50d9f89e5e)"}
+2026-03-02T12:10:08.593050+0800 - ERROR - SITE: et, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69a50da064562)"}
+2026-03-02T12:10:09.438149+0800 - ERROR - SITE: et, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(69a50da132c2b)"}
+2026-03-02T12:10:10.280403+0800 - ERROR - SITE: et, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(69a50da212d62)"}
+2026-03-02T12:12:08.057242+0800 - ERROR - SITE: eu, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69a50e17d4697)"}
+2026-03-02T12:12:09.134456+0800 - ERROR - SITE: eu, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69a50e18b101b)"}
+2026-03-02T12:12:10.008746+0800 - ERROR - SITE: eu, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(69a50e19c77c2)"}
+2026-03-02T12:12:10.918935+0800 - ERROR - SITE: eu, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(69a50e1aad9e0)"}
+2026-03-02T12:14:40.147227+0800 - ERROR - SITE: ev, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69a50eafe8401)"}
+2026-03-02T12:14:41.314968+0800 - ERROR - SITE: ev, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69a50eb11ae27)"}
+2026-03-02T12:14:41.764267+0800 - ERROR - SITE: ev, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(69a50eb193a3c)"}
+2026-03-02T12:14:42.844346+0800 - ERROR - SITE: ev, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(69a50eb2947cd)"}
+2026-03-02T12:16:59.241935+0800 - ERROR - SITE: ew, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69a50f3ae1458)"}
+2026-03-02T12:17:00.256818+0800 - ERROR - SITE: ew, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69a50f3bdf574)"}
+2026-03-02T12:19:52.956440+0800 - ERROR - SITE: ey, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69a50fe8b75ad)"}
+2026-03-02T12:19:54.053120+0800 - ERROR - SITE: ey, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69a50fe9960ef)"}
+2026-03-02T12:22:54.991169+0800 - ERROR - SITE: ez, DEVICE: MOBILE, GAME: ob_slot, MES: {"error":"系統異常，煩請聯繫客服。(69a5109ee49b4)"}
+2026-03-02T12:23:15.114089+0800 - ERROR - SITE: ez, DEVICE: PC, GAME: fun_gaming, MES: {"error":"系統異常，煩請聯繫客服。(69a510b2ea966)"}
+2026-03-02T12:24:27.599257+0800 - ERROR - SITE: ez, DEVICE: PC, GAME: baison_gaming, MES: {"error":"系統異常，煩請聯繫客服。(69a510fb6c697)"}
+2026-03-02T12:24:42.102896+0800 - ERROR - SITE: ez, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69a51109e03f1)"}
+2026-03-02T12:24:42.926092+0800 - ERROR - SITE: ez, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69a5110ab5a55)"}
+2026-03-02T12:27:03.619660+0800 - ERROR - SITE: ez, DEVICE: PC, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(69a51195f147b)"}
+2026-03-02T12:27:06.777796+0800 - ERROR - SITE: ez, DEVICE: MOBILE, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(69a5119967fe1)"}
+2026-03-02T12:28:11.833219+0800 - ERROR - SITE: fa, DEVICE: PC, GAME: gr_poker, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(69a511db41fcc)"}}
+2026-03-02T12:28:12.817635+0800 - ERROR - SITE: fa, DEVICE: MOBILE, GAME: gr_poker, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(69a511dc6cc25)"}}
+2026-03-02T12:28:33.478626+0800 - ERROR - SITE: fa, DEVICE: PC, GAME: t9_live, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(69a511f1488b9)"}}
+2026-03-02T12:28:34.419311+0800 - ERROR - SITE: fa, DEVICE: MOBILE, GAME: t9_live, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(69a511f218d01)"}}
+2026-03-02T12:30:05.877542+0800 - ERROR - SITE: fb, DEVICE: PC, GAME: gr_poker, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(69a5124d7acea)"}}
+2026-03-02T12:30:06.849759+0800 - ERROR - SITE: fb, DEVICE: MOBILE, GAME: gr_poker, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(69a5124e7776e)"}}
+2026-03-02T12:31:19.340020+0800 - ERROR - SITE: fb, DEVICE: MOBILE, GAME: fun_gaming, MES: {"error":"系統異常，煩請聯繫客服。(69a5129746c33)"}
+2026-03-02T12:32:23.753779+0800 - ERROR - SITE: fb, DEVICE: PC, GAME: t9_live, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(69a512d78879f)"}}
+2026-03-02T12:32:24.571366+0800 - ERROR - SITE: fb, DEVICE: MOBILE, GAME: t9_live, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(69a512d85900b)"}}
+2026-03-02T12:34:37.255348+0800 - ERROR - SITE: fb, DEVICE: PC, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(69a5135c2350a)"}
+2026-03-02T12:34:39.818390+0800 - ERROR - SITE: fb, DEVICE: MOBILE, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(69a5135e97ec6)"}2026-03-16T12:00:37.956148+0800 - ERROR - SITE: cu, DEVICE: PC, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(69b7806538d30)"}
+
+2026-03-16T12:00:39.569671+0800 - ERROR - SITE: cu, DEVICE: MOBILE, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(69b78066d0b02)"}
+2026-03-16T12:03:01.770251+0800 - ERROR - SITE: cx, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69b780f58784d)"}
+2026-03-16T12:03:02.295718+0800 - ERROR - SITE: cx, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69b780f61dd91)"}
+2026-03-16T12:04:53.668188+0800 - ERROR - SITE: cx, DEVICE: PC, GAME: ks_fish, MES: {"error":"遊戲館尚未上線"}
+2026-03-16T12:04:54.340295+0800 - ERROR - SITE: cx, DEVICE: MOBILE, GAME: ks_fish, MES: {"error":"遊戲館尚未上線"}
+2026-03-16T12:04:55.071902+0800 - ERROR - SITE: cx, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(69b78166dc556)"}
+2026-03-16T12:04:55.908408+0800 - ERROR - SITE: cx, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(69b78167b472e)"}
+2026-03-16T12:08:04.048752+0800 - ERROR - SITE: db, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69b78223dab65)"}
+2026-03-16T12:08:04.535132+0800 - ERROR - SITE: db, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69b782245f757)"}
+2026-03-16T12:10:03.388913+0800 - ERROR - SITE: dh, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69b7829b362ad)"}
+2026-03-16T12:10:04.241280+0800 - ERROR - SITE: dh, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69b7829c1169a)"}
+2026-03-16T12:10:05.078192+0800 - ERROR - SITE: dh, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69b7829cd54c7)"}
+2026-03-16T12:10:05.919196+0800 - ERROR - SITE: dh, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69b7829db0d06)"}
+2026-03-16T12:15:43.259905+0800 - ERROR - SITE: dk, DEVICE: PC, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(69b783ee50aab)"}
+2026-03-16T12:15:45.118585+0800 - ERROR - SITE: dk, DEVICE: MOBILE, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(69b783f01618f)"}
+2026-03-16T12:18:23.010458+0800 - ERROR - SITE: dn, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69b7848ed2e96)"}
+2026-03-16T12:18:23.858117+0800 - ERROR - SITE: dn, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69b7848fa8126)"}
+2026-03-16T12:20:04.195051+0800 - ERROR - SITE: dn, DEVICE: PC, GAME: ks_fish, MES: {"error":"遊戲館尚未上線"}
+2026-03-16T12:20:04.887746+0800 - ERROR - SITE: dn, DEVICE: MOBILE, GAME: ks_fish, MES: {"error":"遊戲館尚未上線"}
+2026-03-16T12:21:56.107966+0800 - ERROR - SITE: dn, DEVICE: PC, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(69b78563295fc)"}
+2026-03-16T12:21:58.567233+0800 - ERROR - SITE: dn, DEVICE: MOBILE, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(69b78565783de)"}
+2026-03-16T12:24:15.838748+0800 - ERROR - SITE: dq, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69b785efa659b)"}
+2026-03-16T12:24:16.482510+0800 - ERROR - SITE: dq, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69b785f04c0cd)"}
+2026-03-16T12:24:34.962472+0800 - ERROR - SITE: dq, DEVICE: PC, GAME: ks_fish, MES: {"error":"遊戲館尚未上線"}
+2026-03-16T12:24:35.478462+0800 - ERROR - SITE: dq, DEVICE: MOBILE, GAME: ks_fish, MES: {"error":"遊戲館尚未上線"}
+2026-03-16T12:26:55.229572+0800 - ERROR - SITE: ds, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69b7868f1180f)"}
+2026-03-16T12:26:56.041904+0800 - ERROR - SITE: ds, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69b7868fd6b94)"}
+2026-03-16T12:28:49.707762+0800 - ERROR - SITE: ds, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69b78701787cd)"}
+2026-03-16T12:28:50.553607+0800 - ERROR - SITE: ds, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69b787025791c)"}
+2026-03-16T12:34:42.427299+0800 - ERROR - SITE: ee, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69b7886233dbf)"}
+2026-03-16T12:34:43.266861+0800 - ERROR - SITE: ee, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69b78863128e5)"}
+2026-03-16T12:39:33.136370+0800 - ERROR - SITE: eg, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69b78984e579e)"}
+2026-03-16T12:39:33.984510+0800 - ERROR - SITE: eg, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69b78985ba0e4)"}
+2026-03-16T12:40:43.097968+0800 - ERROR - SITE: eg, DEVICE: PC, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(69b789c9e9fa1)"}
+2026-03-16T12:40:44.976989+0800 - ERROR - SITE: eg, DEVICE: MOBILE, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(69b789cc1e8fb)"}
+2026-03-16T12:42:44.652344+0800 - ERROR - SITE: eh, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69b78a44684ef)"}
+2026-03-16T12:42:45.473647+0800 - ERROR - SITE: eh, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69b78a4546520)"}
+2026-03-16T12:44:22.206148+0800 - ERROR - SITE: el, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69b78aa5e581f)"}
+2026-03-16T12:44:22.985855+0800 - ERROR - SITE: el, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69b78aa6ccf1d)"}
+2026-03-16T12:44:32.521152+0800 - ERROR - SITE: el, DEVICE: PC, GAME: rk5_slot, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(69b78ab06cd4a)"}}
+2026-03-16T12:44:33.208985+0800 - ERROR - SITE: el, DEVICE: MOBILE, GAME: rk5_slot, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(69b78ab120958)"}}
+2026-03-16T12:45:12.423057+0800 - ERROR - SITE: el, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69b78ad835132)"}
+2026-03-16T12:45:13.244476+0800 - ERROR - SITE: el, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69b78ad90e8ae)"}
+2026-03-16T12:45:53.735204+0800 - ERROR - SITE: el, DEVICE: PC, GAME: golden_poker, MES: {"error":"Undefined offset: 0"}
+2026-03-16T12:48:29.309258+0800 - ERROR - SITE: en, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69b78b9cd2054)"}
+2026-03-16T12:48:30.132302+0800 - ERROR - SITE: en, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69b78b9de87aa)"}
+2026-03-16T12:48:38.336208+0800 - ERROR - SITE: en, DEVICE: PC, GAME: booongo_game, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(69b78ba5e7228)"}}
+2026-03-16T12:48:39.149004+0800 - ERROR - SITE: en, DEVICE: MOBILE, GAME: booongo_game, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(69b78ba701680)"}}
+2026-03-16T12:56:50.289158+0800 - ERROR - SITE: et, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69b78d9210542)"}
+2026-03-16T12:56:51.186955+0800 - ERROR - SITE: et, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69b78d92e5220)"}
+2026-03-16T12:58:50.851103+0800 - ERROR - SITE: eu, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69b78e0a9ef14)"}
+2026-03-16T12:58:51.800168+0800 - ERROR - SITE: eu, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69b78e0b8a1d2)"}
+2026-03-16T13:01:34.197343+0800 - ERROR - SITE: ev, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69b78eadf0909)"}
+2026-03-16T13:01:35.125498+0800 - ERROR - SITE: ev, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69b78eaee34ec)"}
+2026-03-16T13:04:20.108455+0800 - ERROR - SITE: ew, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69b78f53a4f75)"}
+2026-03-16T13:04:20.996462+0800 - ERROR - SITE: ew, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69b78f54c5801)"}
+2026-03-16T13:07:50.222097+0800 - ERROR - SITE: ey, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69b79025bb340)"}
+2026-03-16T13:07:51.065085+0800 - ERROR - SITE: ey, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69b79026d11cb)"}
+2026-03-16T13:10:37.535612+0800 - ERROR - SITE: ez, DEVICE: PC, GAME: leihuo_esport, MES: {"error":"系統異常，煩請聯繫客服。(69b790cd049db)"}
+2026-03-16T13:12:49.310867+0800 - ERROR - SITE: ez, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69b79150d51e5)"}
+2026-03-16T13:12:50.121006+0800 - ERROR - SITE: ez, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69b79151e0c92)"}
+2026-03-16T13:15:06.000930+0800 - ERROR - SITE: ez, DEVICE: PC, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(69b791d8c9331)"}
+2026-03-16T13:15:08.305532+0800 - ERROR - SITE: ez, DEVICE: MOBILE, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(69b791db5b836)"}
+2026-03-16T13:16:22.049774+0800 - ERROR - SITE: fa, DEVICE: PC, GAME: gr_poker, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(69b7922599521)"}}
+2026-03-16T13:16:23.046177+0800 - ERROR - SITE: fa, DEVICE: MOBILE, GAME: gr_poker, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(69b79226a7239)"}}
+2026-03-16T13:16:42.954686+0800 - ERROR - SITE: fa, DEVICE: PC, GAME: t9_live, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(69b7923a7f80a)"}}
+2026-03-16T13:16:43.733790+0800 - ERROR - SITE: fa, DEVICE: MOBILE, GAME: t9_live, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(69b7923b8780c)"}}
+2026-03-16T13:18:28.913247+0800 - ERROR - SITE: fb, DEVICE: PC, GAME: gr_poker, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(69b792a4813ee)"}}
+2026-03-16T13:18:29.788746+0800 - ERROR - SITE: fb, DEVICE: MOBILE, GAME: gr_poker, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(69b792a56536f)"}}
+2026-03-16T13:19:35.055688+0800 - ERROR - SITE: fb, DEVICE: PC, GAME: fun_gaming, MES: {"error":"系統異常，煩請聯繫客服。(69b792e7009ca)"}
+2026-03-16T13:19:35.801572+0800 - ERROR - SITE: fb, DEVICE: MOBILE, GAME: fun_gaming, MES: {"error":"系統異常，煩請聯繫客服。(69b792e7b7194)"}
+2026-03-16T13:20:33.362969+0800 - ERROR - SITE: fb, DEVICE: PC, GAME: t9_live, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(69b7932128a3e)"}}
+2026-03-16T13:20:34.141601+0800 - ERROR - SITE: fb, DEVICE: MOBILE, GAME: t9_live, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(69b79321e6bfb)"}}
+2026-03-16T13:22:39.139070+0800 - ERROR - SITE: fb, DEVICE: PC, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(69b7939e27d9f)"}
+2026-03-16T13:22:41.861051+0800 - ERROR - SITE: fb, DEVICE: MOBILE, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(69b793a0861b8)"}
+2026-03-16T13:24:12.790690+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: cg_gaming, MES: {"error":"系統異常，煩請聯繫客服。(69b793fcb28f2)"}
+2026-03-16T13:24:43.158115+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: cg_gaming, MES: {"error":"系統異常，煩請聯繫客服。(69b7941b1a910)"}
+2026-03-16T13:24:43.592597+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: xingbao_lottery, MES: {"error":"系統異常，煩請聯繫客服。(69b7941b84fac)"}
+2026-03-16T13:24:43.955190+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: xingbao_lottery, MES: {"error":"系統異常，煩請聯繫客服。(69b7941bdb38c)"}
+2026-03-16T13:25:54.083426+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: winner_sport2, MES: {"error":"系統異常，煩請聯繫客服。(69b7946207acd)"}
+2026-03-16T13:25:54.520558+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: winner_sport2, MES: {"error":"系統異常，煩請聯繫客服。(69b7946272f46)"}
+2026-03-16T13:26:03.482467+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: zg_slot, MES: {"error":"系統異常，煩請聯繫客服。(69b7946b692aa)"}
+2026-03-16T13:26:04.016878+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: zg_slot, MES: {"error":"系統異常，煩請聯繫客服。(69b7946bed2e4)"}
+2026-03-16T13:26:04.768087+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: yz_slot, MES: {"error":"錯誤，無相關資料"}
+2026-03-16T13:26:05.511187+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: yz_slot, MES: {"error":"錯誤，無相關資料"}
+2026-03-16T13:26:05.970241+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: wg_live, MES: {"error":"系統異常，煩請聯繫客服。(69b7946de12f6)"}
+2026-03-16T13:26:06.421125+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: wg_live, MES: {"error":"系統異常，煩請聯繫客服。(69b7946e5ba8c)"}
+2026-03-16T13:26:07.739309+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: hundred_lotto, MES: {"error":"系統異常，煩請聯繫客服。(69b7946fa8c4f)"}
+2026-03-16T13:26:08.421226+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: hundred_lotto, MES: {"error":"系統異常，煩請聯繫客服。(69b794705b203)"}
+2026-03-16T13:26:38.829482+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: rk5_slot, MES: {"error":"系統異常，煩請聯繫客服。(69b7948ebeb17)"}
+2026-03-16T13:27:09.175649+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: rk5_slot, MES: {"error":"系統異常，煩請聯繫客服。(69b794ad1f78a)"}
+2026-03-16T13:27:09.901690+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: we_live, MES: {"error":"系統異常，煩請聯繫客服。(69b794adcfc79)"}
+2026-03-16T13:27:10.485844+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: we_live, MES: {"error":"系統異常，煩請聯繫客服。(69b794ae6b2ea)"}
+2026-03-16T13:27:22.609048+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: spinix, MES: {"error":"系統異常，煩請聯繫客服。(69b794ba87fb7)"}
+2026-03-16T13:27:23.086349+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: spinix, MES: {"error":"系統異常，煩請聯繫客服。(69b794bb07c15)"}
+2026-03-16T13:27:28.926371+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: boya, MES: {"error":"系統異常，煩請聯繫客服。(69b794c0d6754)"}
+2026-03-16T13:27:29.363419+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: boya, MES: {"error":"系統異常，煩請聯繫客服。(69b794c14cbcc)"}
+2026-03-16T13:27:37.758169+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69b794c9ad045)"}
+2026-03-16T13:27:38.154016+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69b794ca1a0fb)"}
+2026-03-16T13:27:38.514973+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: xinhao_live, MES: {"error":"系統異常，煩請聯繫客服。(69b794ca71bab)"}
+2026-03-16T13:27:38.841721+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: xinhao_live, MES: {"error":"系統異常，煩請聯繫客服。(69b794cac1ebb)"}
+2026-03-16T13:27:39.426917+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: xg_slot, MES: {"result":[],"use_iframe":"no"}
+2026-03-16T13:27:39.737768+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: xg_slot, MES: {"result":[],"use_iframe":"no"}
+2026-03-16T13:27:40.092822+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: ks_poker, MES: {"error":"系統異常，煩請聯繫客服。(69b794cc0add1)"}
+2026-03-16T13:27:40.465603+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: ks_poker, MES: {"error":"系統異常，煩請聯繫客服。(69b794cc6618a)"}
+2026-03-16T13:27:40.877832+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: ks_fish, MES: {"error":"系統異常，煩請聯繫客服。(69b794ccca4b7)"}
+2026-03-16T13:27:41.220224+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: ks_fish, MES: {"error":"系統異常，煩請聯繫客服。(69b794cd29635)"}
+2026-03-16T13:28:14.048168+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: vg_slot, MES: {"error":"系統異常，煩請聯繫客服。(69b794edf40c9)"}
+2026-03-16T13:28:14.565360+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: vg_slot, MES: {"error":"系統異常，煩請聯繫客服。(69b794ee7d32d)"}
+2026-03-16T13:28:20.377580+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: golden_f_pg, MES: {"result":[],"use_iframe":"no"}
+2026-03-16T13:28:20.715997+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: golden_f_pg, MES: {"result":[],"use_iframe":"no"}
+2026-03-16T13:28:21.138659+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: golden_f_dglive, MES: {"error":"系統異常，煩請聯繫客服。(69b794f513e7a)"}
+2026-03-16T13:28:21.507189+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: golden_f_dglive, MES: {"error":"系統異常，煩請聯繫客服。(69b794f56f644)"}
+2026-03-16T13:28:21.885433+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: golden_f_obsports, MES: {"result":[],"use_iframe":"no"}
+2026-03-16T13:28:22.188345+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: golden_f_obsports, MES: {"result":[],"use_iframe":"no"}
+2026-03-16T13:28:22.580632+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: golden_f_fcslot, MES: {"result":[],"use_iframe":"no"}
+2026-03-16T13:28:22.918804+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: golden_f_fcslot, MES: {"result":[],"use_iframe":"no"}
+2026-03-16T13:28:23.296514+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: golden_f_rsg, MES: {"result":[],"use_iframe":"no"}
+2026-03-16T13:28:23.631962+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: golden_f_rsg, MES: {"result":[],"use_iframe":"no"}
+2026-03-16T13:28:24.036256+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: golden_f_pinbo, MES: {"error":"系統異常，煩請聯繫客服。(69b794f7f0a94)"}
+2026-03-16T13:28:24.408059+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: golden_f_pinbo, MES: {"error":"系統異常，煩請聯繫客服。(69b794f8573fb)"}
+2026-03-16T13:28:24.799969+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: golden_f_salive, MES: {"error":"系統異常，煩請聯繫客服。(69b794f8b67cc)"}
+2026-03-16T13:28:25.187267+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: golden_f_salive, MES: {"error":"系統異常，煩請聯繫客服。(69b794f921499)"}
+2026-03-16T13:28:25.547766+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: golden_f_dg, MES: {"result":[],"use_iframe":"no"}
+2026-03-16T13:28:25.879880+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: golden_f_dg, MES: {"result":[],"use_iframe":"no"}
+2026-03-16T13:28:26.285906+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: golden_f_xgd, MES: {"result":[],"use_iframe":"no"}
+2026-03-16T13:28:26.613583+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: golden_f_xgd, MES: {"result":[],"use_iframe":"no"}
+2026-03-16T13:28:26.997059+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: golden_f_gdslot, MES: {"result":[],"use_iframe":"yes"}
+2026-03-16T13:28:27.308820+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: golden_f_gdslot, MES: {"result":[],"use_iframe":"yes"}
+2026-03-16T13:28:27.674283+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: golden_f_cg, MES: {"result":[],"use_iframe":"no"}
+2026-03-16T13:28:28.003408+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: golden_f_cg, MES: {"result":[],"use_iframe":"no"}
+2026-03-16T13:28:28.365737+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: golden_f_bl, MES: {"error":"系統異常，煩請聯繫客服。(69b794fc4d2ec)"}
+2026-03-16T13:28:28.730132+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: golden_f_bl, MES: {"error":"系統異常，煩請聯繫客服。(69b794fca69c7)"}
+2026-03-16T13:28:29.128151+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: golden_f_acewintf, MES: {"result":[],"use_iframe":"no"}
+2026-03-16T13:28:29.472734+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: golden_f_acewintf, MES: {"result":[],"use_iframe":"no"}
+2026-03-16T13:28:29.858318+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: golden_f_xgps, MES: {"result":[],"use_iframe":"no"}
+2026-03-16T13:28:30.201305+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: golden_f_xgps, MES: {"result":[],"use_iframe":"no"}
+2026-03-16T13:28:30.565492+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: golden_f_hw, MES: {"result":[],"use_iframe":"no"}
+2026-03-16T13:28:30.878755+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: golden_f_hw, MES: {"result":[],"use_iframe":"no"}
+2026-03-16T13:28:31.245234+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: golden_f_welive, MES: {"error":"系統異常，煩請聯繫客服。(69b794ff304ce)"}
+2026-03-16T13:28:31.606472+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: golden_f_welive, MES: {"error":"系統異常，煩請聯繫客服。(69b794ff888dd)"}
+2026-03-16T13:28:31.979718+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: golden_f_els, MES: {"result":[],"use_iframe":"no"}
+2026-03-16T13:28:32.311441+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: golden_f_els, MES: {"result":[],"use_iframe":"no"}
+2026-03-16T13:28:38.291244+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: gc_lottery, MES: {"error":"系統異常，煩請聯繫客服。(69b795063b67c)"}
+2026-03-16T13:28:38.856022+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: gc_lottery, MES: {"error":"系統異常，煩請聯繫客服。(69b79506c2670)"}
+2026-03-16T13:28:39.455843+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: rg_live, MES: {"error":"系統異常，煩請聯繫客服。(69b7950763b04)"}
+2026-03-16T13:28:39.982496+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: rg_live, MES: {"error":"系統異常，煩請聯繫客服。(69b79507e45e0)"}
+2026-03-16T13:28:41.145098+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: kt_games, MES: {"error":"系統異常，煩請聯繫客服。(69b7950917e91)"}
+2026-03-16T13:28:42.068534+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: kt_games, MES: {"error":"系統異常，煩請聯繫客服。(69b7950a02c72)"}
+2026-03-16T13:28:46.038039+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: upg_lottery, MES: {"error":"系統異常，煩請聯繫客服。(69b7950df2074)"}
+2026-03-16T13:28:46.463414+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: upg_lottery, MES: {"error":"系統異常，煩請聯繫客服。(69b7950e65a63)"}
+2026-03-16T13:28:46.993756+0800 - ERROR - SITE: newab, DEVICE: PC, GAME: rg_lottery, MES: {"error":"系統異常，煩請聯繫客服。(69b7950ee5a1a)"}
+2026-03-16T13:28:47.527310+0800 - ERROR - SITE: newab, DEVICE: MOBILE, GAME: rg_lottery, MES: {"error":"系統異常，煩請聯繫客服。(69b7950f7569b)"}
+2026-03-30T11:09:11.085155+0800 - ERROR - SITE: cu, DEVICE: PC, GAME: atg_slot, MES: {"error":"Undefined index: atg_slot"}
+2026-03-30T11:09:11.409330+0800 - ERROR - SITE: cu, DEVICE: MOBILE, GAME: atg_slot, MES: {"error":"Undefined index: atg_slot"}
+2026-03-30T11:11:01.929110+0800 - ERROR - SITE: cu, DEVICE: PC, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(69c9e9c4e705b)"}
+2026-03-30T11:11:03.096553+0800 - ERROR - SITE: cu, DEVICE: MOBILE, GAME: glc_slot, MES: {"error":"系統異常，煩請聯繫客服。(69c9e9c67f6a7)"}
+2026-03-30T11:11:22.905098+0800 - ERROR - SITE: cx, DEVICE: PC, GAME: sa_gaming, MES: {"error":"系統異常，煩請聯繫客服。(69c9e9dab7fc5)"}
+2026-03-30T11:11:23.361086+0800 - ERROR - SITE: cx, DEVICE: MOBILE, GAME: sa_gaming, MES: {"error":"系統異常，煩請聯繫客服。(69c9e9db3484d)"}
+2026-03-30T11:13:16.037786+0800 - ERROR - SITE: cx, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69c9ea4bcf6a9)"}
+2026-03-30T11:13:16.485755+0800 - ERROR - SITE: cx, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69c9ea4c50f3a)"}
+2026-03-30T14:12:17.168997+0800 - ERROR - SITE: cx, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69ca1440eb273)"}
+2026-03-30T14:12:18.147892+0800 - ERROR - SITE: cx, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69ca1441f1cc2)"}
+2026-03-30T14:14:13.284782+0800 - ERROR - SITE: cx, DEVICE: PC, GAME: ks_fish, MES: {"error":"遊戲館尚未上線"}
+2026-03-30T14:14:14.072502+0800 - ERROR - SITE: cx, DEVICE: MOBILE, GAME: ks_fish, MES: {"error":"遊戲館尚未上線"}
+2026-03-30T14:14:14.933726+0800 - ERROR - SITE: cx, DEVICE: PC, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(69ca14b6b78a5)"}
+2026-03-30T14:14:15.848747+0800 - ERROR - SITE: cx, DEVICE: MOBILE, GAME: mt_live, MES: {"error":"系統異常，煩請聯繫客服。(69ca14b7a70f2)"}
+2026-03-30T14:19:41.412076+0800 - ERROR - SITE: dh, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69ca15fd349ad)"}
+2026-03-30T14:19:42.215732+0800 - ERROR - SITE: dh, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69ca15fe0cbee)"}
+2026-03-30T14:19:43.069470+0800 - ERROR - SITE: dh, DEVICE: PC, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69ca15fed8c3c)"}
+2026-03-30T14:19:43.901151+0800 - ERROR - SITE: dh, DEVICE: MOBILE, GAME: t9_live, MES: {"error":"系統異常，煩請聯繫客服。(69ca15ffaf0db)"}
+2026-03-30T14:29:13.059551+0800 - ERROR - SITE: dn, DEVICE: PC, GAME: ks_fish, MES: {"error":"遊戲館尚未上線"}
+2026-03-30T14:29:13.778627+0800 - ERROR - SITE: dn, DEVICE: MOBILE, GAME: ks_fish, MES: {"error":"遊戲館尚未上線"}
+2026-03-30T14:33:20.769086+0800 - ERROR - SITE: dq, DEVICE: PC, GAME: winner_sport2, MES: {"errors":{"message":["「目標」錢包對應遊戲館維護中"]}}
+2026-03-30T14:33:21.504809+0800 - ERROR - SITE: dq, DEVICE: MOBILE, GAME: winner_sport2, MES: {"errors":{"message":["「目標」錢包對應遊戲館維護中"]}}
+2026-03-30T14:33:37.535181+0800 - ERROR - SITE: dq, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69ca19415c396)"}
+2026-03-30T14:33:38.403628+0800 - ERROR - SITE: dq, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69ca19423bbeb)"}
+2026-03-30T14:34:06.852544+0800 - ERROR - SITE: dq, DEVICE: PC, GAME: ks_fish, MES: {"error":"遊戲館尚未上線"}
+2026-03-30T14:34:07.644239+0800 - ERROR - SITE: dq, DEVICE: MOBILE, GAME: ks_fish, MES: {"error":"遊戲館尚未上線"}
+2026-03-30T14:37:05.960953+0800 - ERROR - SITE: ds, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69ca1a11c1def)"}
+2026-03-30T14:37:06.753617+0800 - ERROR - SITE: ds, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69ca1a128f0de)"}
+2026-03-30T14:53:56.623966+0800 - ERROR - SITE: ek, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69ca1e046afc6)"}
+2026-03-30T14:53:57.101621+0800 - ERROR - SITE: ek, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69ca1e04e7481)"}
+2026-03-30T14:55:04.044865+0800 - ERROR - SITE: el, DEVICE: PC, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69ca1e47d6615)"}
+2026-03-30T14:55:04.862474+0800 - ERROR - SITE: el, DEVICE: MOBILE, GAME: new_super_sport, MES: {"error":"系統異常，煩請聯繫客服。(69ca1e48a8a91)"}
+2026-03-30T14:55:12.231267+0800 - ERROR - SITE: el, DEVICE: PC, GAME: rk5_slot, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(69ca1e50256c8)"}}
+2026-03-30T14:55:12.932805+0800 - ERROR - SITE: el, DEVICE: MOBILE, GAME: rk5_slot, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(69ca1e50d2adb)"}}
+2026-03-30T14:59:33.950167+0800 - ERROR - SITE: en, DEVICE: PC, GAME: booongo_game, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(69ca1f55c85e7)"}}
+2026-03-30T14:59:34.734155+0800 - ERROR - SITE: en, DEVICE: MOBILE, GAME: booongo_game, MES: {"errors":{"message":"遊戲館帳號建立失敗，煩請聯繫客服。(69ca1f5692687)"}}
+2026-03-30T15:33:26.678760+0800 - ERROR - SITE: fb, DEVICE: MOBILE, GAME: bet1_slot, MES: {"error":"系統異常，煩請聯繫客服。(69ca274680faa)"}
