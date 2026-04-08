@@ -3,12 +3,24 @@ from bs4 import BeautifulSoup
 from selenium import webdriver
 from loguru import logger
 import time
+import sys
 from functools import wraps
 import config
 import importlib
 
 importlib.reload(config)
 URLDICT = config.URLDICT
+
+# 先移除預設的處理器（避免重複輸出）
+logger.remove()
+
+# 重新添加處理器，自定義格式
+# {time:YYYY-MM-DD HH:mm:ss} 就是你要的漂亮格式
+logger.add(
+    sys.stderr, 
+    format="<green>{time:YYYY-MM-DD HH:mm:ss}</green> - <level>| {level} |</level> - <cyan>{name}:{function}:{line}</cyan> - {message}",
+    colorize=True
+)
 
 def timing(func):
     @wraps(func)
@@ -31,7 +43,7 @@ def main():
     # Set Logger
     logger.add("./Log/GameStaus.log", format="{time} - {level} - {message}", rotation="500 MB", level="ERROR", enqueue=True)
 
-    # Token Payload
+    # Login Api Payload
     payload = {
         "last_login_browser": "",
         "last_login_device": "desktop",
@@ -88,6 +100,20 @@ def main():
                 SAMELIST.append(b_item)
         return SAMELIST
 
+    def transfer_(domain, header, masterId, targetId):
+        transfer_api = f"https://api.{domain}/api/station-wallet/transfer?subDomain=www&lang=zh-Hant"
+        payload = {
+            "fromWallet": masterId,
+            "toWallet": targetId,
+            "amount": "1"
+        }
+        req = requests.post(transfer_api, headers=header, data=payload)
+        req.status_code
+        try:
+            return (req.status_code, req.json())
+        except:
+            return (req.status_code, req.text)
+
     for site, domain in URLDICT.items():
         logger.info(f"Start Test {site}")
         # Get Token
@@ -105,7 +131,6 @@ def main():
         url = f"https://api.{domain}/api/station-wallet/get-list"
         r = requests.get(url, headers=header, params=param)
         data = r.json()
-        # print(data)
 
         # Params
         GAME_WALLET = []
@@ -114,9 +139,8 @@ def main():
         SKIPLIST = []
 
         for n in data:
-            GAME_WALLET.append((n, data[n]["id"]))
-
-
+            if data[n]["status"] == "normal":
+                GAME_WALLET.append((n, data[n]["id"]))
 
         station = requests.get(f"https://api.{domain}/api/station", headers=header)
         gameTypeList = ['hots', 'live', 'keno', 'e-game', 'e-battle', 'sport']
@@ -139,6 +163,7 @@ def main():
         for game, wallet in GAME_WALLET:
             dict_b = {k: v for k, v in SKIPLIST}
             if game == "master":
+                masterId = wallet
                 continue
             elif game in dict_b:
                 # 把 list_b 轉成 dict 方便直接查
@@ -146,6 +171,15 @@ def main():
                 logger.info(f"SITE: {site}, GAME: {game}, MES: {dict_b[game]}")
                 continue
             waitTime = random.randint(1, 3)
+
+            # 處理轉點
+            response = transfer_(domain, header, masterId, wallet)
+            if response[0] != 200:
+                logger.error(f"SITE: {site}, GAME: {game}, MES: {response}")
+            else:
+                logger.info(f"SITE: {site}, GAME: {game}, MES: Transfer OK")         
+
+            # 處理進遊戲
             for device in DEVICE_L:
                 ## 有自製大廳處理方式
                 if any(re_game == game for re_game, re_wallet in repeat_game):
